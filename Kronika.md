@@ -410,7 +410,7 @@ Na tych polach w 1848 roku zniknęły konie Johanna Siega. [15](https://www.di
 
 Stąd nadjechały czołgi w lutym 1945 roku. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Ma [własną kronikę](https://adamzorib.github.io/miedzyborz/).
 
-**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Brzeziu z mapy
 
