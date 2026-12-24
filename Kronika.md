@@ -154,6 +154,8 @@ Szkoła w Eickfier w urzędowym spisie. [32](https://archive.org/details/dlibr
 
 Radzieckie czołgi nadjechały od [Międzyborza](https://adamzorib.github.io/miedzyborz/). W Brzeziu trafiły na silny opór. Dowódca wysłał więc batalion, który objechał wieś i uderzył od zachodu. Wieczorem brygada była już pod Białym Borem. [33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Tak opisała to gazeta w czterdziestą rocznicę. Inne kalendarium podaje, że wieś zajęto 27 lutego. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Może czołgi przejechały pierwsze, a piechota przyszła później.
 
+Koło Brzezia Niemcy uderzyli jeszcze czołgami z boku. Opisał to po latach generał Chariton Chudałow, dowódca radzieckiej dywizji. Według niego major Kryłow sam stanął przy dziale, gdy obsługa ponosiła straty, i został ranny. Szeregowy Musojew trafił trzy czołgi. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) To relacja jednej strony. Liczb nie da się dziś sprawdzić.
+
 O tym, jak uciekali stąd mieszkańcy, nie znaleźliśmy żadnej relacji.
 
 ## 1945–1989 · Wołowe Lasy
@@ -312,7 +314,7 @@ W niemieckich wykazach szukaj zestawu *Eickfier, Kreis Schlochau*. Uwaga: Eichf
 
 Urząd stanu cywilnego i katolicka parafia były na miejscu. Ewangelicy należeli w 1910 roku do Drzonowa, po niemiecku Schönau. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Starszych katolików, sprzed 1863 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [21](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=197)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [50](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [51](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -561,7 +563,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 49. [Mapa 1:25 000, arkusz 2167 Baldenburg, 1936 (skraj wschodni: arkusz 2168 Bölzig, 1934)](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) · MAPA  
    Eickfier, Höllenfließ, Seemühl, Stremlau, Quaks i Penkuhl. — Odczyt ze skanu · XII 2026
 
-50. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+50. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+   S. 226–228. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej o walce 35. pułku z czołgami „w rejonie Eickfier”. — Sprawdzono ze źródłem · XII 2026
+
+51. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
