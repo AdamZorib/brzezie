@@ -100,7 +100,7 @@ W sierpniu 1861 roku na drodze między Brzeziem a Pieniężnicą znaleziono z
 
 ### Własna parafia
 
-W latach 1863–1864 Brzezie zostało osobną parafią. Należały do niej kościoły w Białym Borze i Pieniężnicy. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) W 1868 roku wieś miała 1173 mieszkańców. Czterech na pięciu było katolikami. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) Dwieście lat wcześniej był nim tylko karczmarz. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+W latach 1863–1864 Brzezie zostało osobną parafią. Należały do niej kościoły w Białym Borze i Pieniężnicy. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) W grudniu 1867 roku wieś miała 1142 mieszkańców, a cztery lata później 1155. W 1871 roku katolikami było ponad czterech na pięciu mieszkańców. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Dwieście lat wcześniej był nim tylko karczmarz. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 ## 1871–1918 · „W zdrowej okolicy”
 
@@ -316,7 +316,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1868 | 1173 | 132 domy. 942 katolików, 219 ewangelików. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| przed 1867 | 1173 | 132 domy. 942 katolików, 219 ewangelików. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1867 | 1142 | Spis powszechny. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 1155 | 145 domów. We wsi 1117 osób, w osadach Grenzort i Petershof 38. 985 katolików, 157 ewangelików, 13 Żydów. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1878 | 1189 | Według książki o poczcie. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88) |
 | 1885 | 1110 | 143 domy. 957 katolików, 144 ewangelików, 9 Żydów. [24](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 1204 | 158 domów. 1009 katolików, 186 ewangelików, 9 Żydów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -355,7 +357,7 @@ W niemieckich wykazach szukaj zestawu *Eickfier, Kreis Schlochau*. Uwaga: Eichf
 
 Urząd stanu cywilnego i katolicka parafia były na miejscu. Ewangelicy należeli w 1910 roku do Drzonowa, po niemiecku Schönau. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Starszych katolików, sprzed 1863 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=197)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [59](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -449,7 +451,7 @@ Brzezie, bis 1945 Eickfier, wurde am 30. Juni 1590 gegründet. Marcus Wulschlege
 
 Die Fachwerkkirche St. Laurentius stammt von 1812 und wurde 1924 erweitert. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) Am 29. Mai 1922 brannten fünf Gehöfte nieder. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333831) Am 25. Februar 1945 wurde um das Dorf gekämpft. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
 
-Einwohner: 1173 im Jahr 1868, 1204 im Jahr 1895, 1175 im Jahr 1910, 912 im Jahr 1939. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+Einwohner: 1155 im Jahr 1871, 1204 im Jahr 1895, 1175 im Jahr 1910, 912 im Jahr 1939. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 Zur Familienforschung: Standesamt und katholisches Kirchspiel Eickfier, evangelisches Kirchspiel Schönau. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Vor 1863 katholisch zu Flötenstein. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) Nicht verwechseln mit Eichfier, Kreis Deutsch Krone.
 
@@ -631,7 +633,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 58. [Raport o stanie Gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
    Brzezie: 435 mieszkańców na 31 XII 2025, całe sołectwo 453. — Sprawdzono ze źródłem · XII 2026
 
-59. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+59. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 24 „Eickfier”: 1155 osób, 145 domów, 952 urodzone na miejscu, 985 katolików; w 1867 roku 1142 osoby. — Odczyt ze skanu · XII 2026
+
+60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
