@@ -34,7 +34,7 @@ W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była 
 
 ### Pięciu z dwudziestu czterech
 
-Potem przyszła wojna ze Szwedami. W 1664 roku królewscy urzędnicy zapisali: „Bywało gburów 24”. Zostało pięciu. „Drugie gburstwa pusto leżą”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. We wsi mieszkali jeszcze dwaj sołtysi, kowal, dwaj karczmarze, dziewięciu ogrodników i sześciu komorników, czyli ludzi bez własnego domu. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W latach 1655–1660 trwała wojna ze Szwedami. W 1664 roku królewscy urzędnicy zapisali: „Bywało gburów 24”. Zostało pięciu. „Drugie gburstwa pusto leżą”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. We wsi mieszkali jeszcze dwaj sołtysi, kowal, dwaj karczmarze, dziewięciu ogrodników i sześciu komorników, czyli ludzi bez własnego domu. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz jest gburów pięciu”](assets/wies1664.webp)
 
