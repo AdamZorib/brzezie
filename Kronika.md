@@ -18,7 +18,7 @@ Początek przywileju w druku z 1935 roku. Nazwiska obu sołtysów są w śro
 
 ### Brieskakus
 
-Dokument mówi o „Nowej Wsi, zwanej Brieskakus”. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Bagno na północ od wsi nazywało się „der Kaks”. [5](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Językoznawca łączy nazwę wsi z brzozą i z tym bagnem. W sąsiedniej Pieniężnicy, zwanej Czarny Kakusz, widzi kaszubskie słowo na błędny ognik. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Przez bagno płynęła tamtędy Höllenfließ, czyli Piekielna Struga. Tak podpisano ją jeszcze na mapie z 1936 roku. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+Dokument mówi o „Nowej Wsi, zwanej Brieskakus”. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Bagno na północ od wsi nazywało się „der Kaks”. [5](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Językoznawca łączy nazwę wsi z brzozą i z tym bagnem. W sąsiedniej Pieniężnicy, zwanej Czarny Kakusz, widzi kaszubskie słowo na błędny ognik. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Przez bagno koło Brzezia płynęła Höllenfließ, czyli Piekielna Struga. Tak podpisano ją jeszcze na mapie z 1936 roku. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
 
 Nazwę Eickfier językoznawca tłumaczy jako las dębowy. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) W polskich papierach pisano Ekfir, Equir, a nawet Ecquira. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -47,6 +47,8 @@ Wieś w spisie dóbr królewskich pod nazwą Ecquira. [9](https://polona.pl/pre
 Zamiast codziennej pracy na zamek każdy gospodarz miał płacić 24 złote rocznie. Zostały inne obowiązki. Trzeba było kosić, orać i zbierać zboże w folwarku Hammer. Trzy łaszty żyta trzeba było zawieźć do Gdańska. Trzej chłopi przez całą zimę ciągnęli zamkową sieć na ryby. Mieli mieć dobre buty. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Osiem lat wcześniej gospodarzy było pięciu. Umowa wymienia już szesnastu, wszystkich z nazwiska. Pięciu z nich to Wolslegerowie, tak samo jak sołtys. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) To najpewniej potomkowie założyciela z 1590 roku.
+
+W 1696 roku spisano nową umowę, na trzy lata. Puste gospodarstwa nadal stały puste, a wieś miała płacić zamkowi także za nie: 20 złotych od każdego. Do Gdańska trzeba było wozić już cztery łaszty żyta. Mieszkańcy poskarżyli się za to na miarę, którą ksiądz mierzył swoją daninę, i wróciła dawna. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Szesnastu z nazwiska](assets/umowa1672.webp)
 
@@ -128,7 +130,7 @@ Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono 
 
 ### Znowu Wollschlägerowie
 
-W tym samym roku sąd szukał żołnierzy rezerwy, którzy wyjechali bez pozwolenia. Na liście są dwaj z Brzezia: ułan Johann Wollschläger i Anton Wollschläger. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
+W 1885 roku sąd szukał żołnierzy rezerwy, którzy wyjechali bez pozwolenia. Na liście są dwaj z Brzezia: ułan Johann Wollschläger i Anton Wollschläger. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
 
 ### Najwięcej ludzi
 
