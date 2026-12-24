@@ -23,5 +23,5 @@ Skrypty korzystają ze standardowej biblioteki Pythona 3.
 
 ## Źródła i prawa do materiałów
 
-- Okładka: kościół świętego Wawrzyńca w Brzeziu, fotografia z albumu „Ostmark” z 1927 roku.
+- Okładka: kościół świętego Wawrzyńca w Brzeziu, 2011 rok, fot. geo573 (CC BY 3.0, Wikimedia Commons).
 - Pochodzenie pozostałych materiałów podano w podpisach i wykazie źródeł. Przy dalszym wykorzystaniu zachowaj podpisy i sprawdź warunki właściwe dla danego materiału. Licencje krojów pisma znajdują się w katalogu `assets`.
