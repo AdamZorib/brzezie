@@ -30,7 +30,7 @@ Zboże wożono do młyna. Od 1635 roku mełł je mieszkańcom Mikołaj Hinz z 
 
 ### Kazanie z książki
 
-W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była luterańska. Katolikiem był tylko karczmarz. Kościół należał do parafii w Koczale. Kiedy proboszcz stamtąd nie przyjeżdżał, ludziom czytał kazanie nauczyciel, też luteranin. Wizytator kazał go wymienić. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była luterańska. Katolikiem był tylko karczmarz. Kościół należał do parafii w [Koczale](https://adamzorib.github.io/koczala/). Kiedy proboszcz stamtąd nie przyjeżdżał, ludziom czytał kazanie nauczyciel, też luteranin. Wizytator kazał go wymienić. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 ### Pięciu z dwudziestu czterech
 
@@ -124,7 +124,7 @@ Trzy miesiące później nad wsią przeszła burza, „jakiej tu chyba jeszcze n
 
 ### Telefon
 
-Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134) Szkoła miała wtedy trzy posady nauczycieli. Jesienią na trzecią znów kogoś szukano. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
+Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134) Szkoła miała wtedy trzy posady nauczycieli. Jesienią na trzecią znów kogoś szukano. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900) Dwa lata później wszystkie były obsadzone. Joseph Frydrychowicz, Emil Völz i Martin Hohenhaus uczyli razem 265 dzieci. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
 ### Znowu Wollschlägerowie
 
@@ -325,7 +325,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 1136 | 143 domy. 1004 katolików, 129 ewangelików, 3 Żydów. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 1175 | 154 domy. Tylko jedna osoba podała, że mówi też innym językiem niż niemiecki. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 951 | Na ośmiu mieszkańców siedmiu było katolikami. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
-| 1933 | 971 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 971 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 912 | 223 gospodarstwa domowe. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
 | 1947 | 169 rodzin | 86 polskich i 83 ukraińskie. [40](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) |
 | 2002 | 468 | Spis powszechny. [2](https://www.polskawliczbach.pl/wies_Brzezie_rzeczenica_pomorskie) |
@@ -358,7 +358,7 @@ W niemieckich wykazach szukaj zestawu *Eickfier, Kreis Schlochau*. Uwaga: Eichf
 
 Urząd stanu cywilnego i katolicka parafia były na miejscu. Ewangelicy należeli w 1910 roku do Drzonowa, po niemiecku Schönau. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Starszych katolików, sprzed 1863 roku, szukaj w parafii Koczała, po niemiecku Flötenstein. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=197)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -408,7 +408,7 @@ Na tych polach w 1848 roku zniknęły konie Johanna Siega. [15](https://www.di
 
 Stąd nadjechały czołgi w lutym 1945 roku. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Ma [własną kronikę](https://adamzorib.github.io/miedzyborz/).
 
-**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Brzeziu z mapy
 
@@ -637,10 +637,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 59. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 24 „Eickfier”: 1155 osób, 145 domów, 952 urodzone na miejscu, 985 katolików; w 1867 roku 1142 osoby. — Odczyt ze skanu · XII 2026
 
-60. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+60. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) · DE  
+   S. 124, nr 15: szkoła katolicka, 3 klasy, 3 nauczycieli, 265 uczniów; Joseph Frydrychowicz, Emil Völz, Martin Hohenhaus. — Odczyt ze skanu · XII 2026
+
+61. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Eickfier: 1925: 952, 1933: 971, 1939: 910. — Sprawdzono ze źródłem · XII 2026
 
-61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
