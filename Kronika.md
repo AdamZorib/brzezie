@@ -164,6 +164,10 @@ Został tu do śmierci. W 1894 roku chorował na serce przez siedem miesięcy.
 
 Nekrolog proboszcza Augusta Schultza w gazecie z Rosenheim, 19 sierpnia 1894 roku. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
 
+### Ogier na kredyt
+
+Latem 1894 roku gospodarze z okręgów Brzezie i [Koczała](https://adamzorib.github.io/koczala/) założyli związek hodowli koni. Namówił ich do tego naczelnik okręgu Trabandt. Zgłosili tyle klaczy, że minister pożyczył im bez odsetek 1820 marek na wspólnego ogiera. Miał stać w miejscowości Hammer, najpewniej w tej samej, w której był młyn. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
+
 ### Czterdzieści marek za drzewa
 
 Joseph Frydrychowicz uczył w Brzeziu co najmniej od 1887 roku. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) Zajmował się też drzewami owocowymi. Tuż przed Bożym Narodzeniem 1894 roku gazeta podała, że najwyższy urzędnik prowincji przyznał mu za to 40 marek nagrody. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_300_247901/page/n4/mode/1up) Czy sadził je przy szkole, czy uczył tego gospodarzy, gazeta nie napisała.
@@ -765,6 +769,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Die Dorfschule zu Eickfiehr”. — Odczyt ze skanu · XII 2026
+
+79. [„Der Gesellige”, Grudziądz, nr 204, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2) · DE  
+   Wiadomość znad granicy pomorskiej z 29 sierpnia: związek hodowli koni — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
