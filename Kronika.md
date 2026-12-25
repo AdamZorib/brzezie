@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Dwieście talarów i puste pola
 
-Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do [Białego Boru](https://adamzorib.github.io/bialy-bor/), na północy gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do [Białego Boru](https://adamzorib.github.io/bialy-bor/), na północy gminy Rzeczenica. Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Dwaj założyciele
 
@@ -80,6 +80,10 @@ Dzisiejszy kościół stanął w 1812 roku, po pożarze wsi. Ze starego uratow
 
 W 1833 roku Brzezie i Pieniężnica trafiły do podręcznika jako przykład wsi z bardzo złą ziemią. Ludzie oddawali tu całą słomę bydłu. Pod krowy ścielili torf i mech. Tylko tak mieli dość nawozu na pola. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) W 1858 roku obie wsie założyły spółkę do osuszania bagien. [17](https://www.digitale-sammlungen.de/de/view/bsb11001852?page=528)
 
+### Dziesięć lat w szkole
+
+August Seeger był synem nauczyciela z Brzezia. Do gimnazjum w Chojnicach chodził dziesięć lat. Zdał maturę w 1837 roku, kiedy miał już dwadzieścia pięć lat, i poszedł uczyć się na księdza do Pelplina. Został proboszczem. W 1866 roku już nie żył. [65](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n46) [66](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n31)
+
 ### Konie Johanna Siega
 
 26 sierpnia 1848 roku handlarz desek Johann Sieg wracał ze Szczecinka do Brzezia. Koło Dyminka zniknęły mu dwa konie razem z wozem. Złodzieje zabrali też dwie nowe czapki kupione w Szczecinku. Podejrzewano dwóch braci, którzy uciekli. [15](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=857)
@@ -110,13 +114,15 @@ W latach 1863–1864 Brzezie zostało osobną parafią. Należały do niej koś
 
 Urzędowa książka z 1878 roku opisuje Brzezie w siedmiu wierszach. Piaszczysta ziemia, ale zdrowa okolica. 1189 mieszkańców. Handlują bydłem i smołą. Latem część z nich wyjeżdża do pracy „w lepsze strony”. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
+Dwanaście lat później Karl Kaerger wydał książkę o ludziach, którzy co roku jeździli na roboty do Saksonii. W Brzeziu było ich 120 na 1110 mieszkańców, więcej niż co dziesiąty. Na liście wsi powiatu to piąte miejsce. [70](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
 ![Wieś w siedmiu wierszach](assets/poczta1878.webp)
 
 Hasło w urzędowej książce o poczcie Rzeszy. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
 ### Bramy dla księdza
 
-14 czerwca 1885 roku wieś witała nowego proboszcza. Nazywał się Schultz. Postawiono kilka bram z napisami. Plebanię i kościół ozdobiono wieńcami. Rano dzieci ze szkoły śpiewały i mówiły wiersze. O dziesiątej ruszyła procesja, a [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) przyjechał z dokumentem. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
+14 czerwca 1885 roku wieś witała nowego proboszcza. Nazywał się August Schultz. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176) Postawiono kilka bram z napisami. Plebanię i kościół ozdobiono wieńcami. Rano dzieci ze szkoły śpiewały i mówiły wiersze. O dziesiątej ruszyła procesja, a [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) przyjechał z dokumentem. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
 
 ![„Naszego kochanego księdza proboszcza Schultza”](assets/proboszcz1885.webp)
 
@@ -132,9 +138,35 @@ Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono 
 
 W 1885 roku sąd szukał żołnierzy rezerwy, którzy wyjechali bez pozwolenia. Na liście są dwaj z Brzezia: ułan Johann Wollschläger i Anton Wollschläger. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
 
+### Lata w Bawarii
+
+Proboszcz August Schultz pochodził z powiatu tucholskiego. W latach siedemdziesiątych państwo pruskie zaostrzyło przepisy przeciw Kościołowi katolickiemu. Schultz pracował wtedy długo w Bawarii. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_194_247446/page/n2/mode/1up) Był księdzem w Kreuzpullach, małej wsi pod Monachium. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176) Wiosną 1884 roku na własną prośbę odszedł stamtąd ze służby. [69](https://www.digitale-sammlungen.de/de/view/bsb11483285?page=446) Rok później Brzezie witało go bramami.
+
+Został tu do śmierci. W 1894 roku chorował na serce przez siedem miesięcy. Zmarł 16 sierpnia, kwadrans po drugiej w nocy. Miał około siedemdziesięciu czterech lat. Trzy dni później nekrolog wydrukowała gazeta w Rosenheim, na południu Bawarii. Podpisał go Franz Schultz z Ostrowitego pod Chojnicami, pewnie brat. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
+
+![Nekrolog proboszcza](assets/schultz1894.webp)
+
+Nekrolog proboszcza Augusta Schultza w gazecie z Rosenheim, 19 sierpnia 1894 roku. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
+
+### Czterdzieści marek za drzewa
+
+Joseph Frydrychowicz uczył w Brzeziu co najmniej od 1887 roku. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) Zajmował się też drzewami owocowymi. Tuż przed Bożym Narodzeniem 1894 roku gazeta podała, że najwyższy urzędnik prowincji przyznał mu za to 40 marek nagrody. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_300_247901/page/n4/mode/1up) Czy sadził je przy szkole, czy uczył tego gospodarzy, gazeta nie napisała.
+
 ### Najwięcej ludzi
 
 W 1895 roku Brzezie miało 1204 mieszkańców i 158 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Na północy należał do niego Quaks, jedenaście domów rozrzuconych przy bagnie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) W młynie Seemühl gospodarzył Otto Wenzel. W 1894 roku szukał przez gazetę „dzielnego i uczciwego” młynarczyka. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429)
+
+### Dawni żołnierze
+
+W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker namawiał ich, żeby założyli związek. Gazeta napisała, że „wreszcie” się udało. Zapisało się trzydziestu sześciu. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) W czerwcu 1900 roku byli na zjeździe takich związków w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250)
+
+### Pierwsze miejsce
+
+W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównano duże wsie w Prusach Zachodnich, te powyżej tysiąca mieszkańców. Brzezie wyszło na pierwszym miejscu: prawie dziewięciu na dziesięciu mieszkańców to byli katolicy mówiący po niemiecku. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+![Pierwsze miejsce](assets/katolicy1910.webp)
+
+Brzezie, czyli Eickfier, na czele listy dużych wsi z katolikami mówiącymi po niemiecku. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
 ## 1918–1945 · Poniedziałek w południe
 
@@ -161,6 +193,12 @@ W 1927 roku do szkoły chodziło 143 dzieci, w tym sześcioro ewangelików. U
 ![Stu czterdziestu trzech uczniów](assets/szkola1927.webp)
 
 Szkoła w Eickfier w urzędowym spisie. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+### Nauczyciel i lekarz
+
+Franz Sengpiel urodził się w Brzeziu w 1879 roku. Skończył szkołę dla nauczycieli w Kościerzynie i kurs rysunku w Berlinie. Potem sam kształcił przyszłych nauczycieli w Elblągu. [74](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391)
+
+Josef Klemp urodził się tu 22 października 1913 roku, w rodzinie rolnika. Matka była z domu Wollschläger. We wrześniu 1941 roku został w Berlinie doktorem medycyny. [75](https://archive.org/details/IA40153504_0178/page/n29/mode/1up) Nazwisko matki nosił też człowiek, który trzysta pięćdziesiąt lat wcześniej zakładał wieś. Czy to ta sama rodzina, nie wiemy.
 
 ### Krzywa Strona
 
@@ -284,7 +322,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 IX 1885** — Wielka burza. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
 
+**16 VIII 1894** — Umiera proboszcz August Schultz. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
+
 **1895** — 1204 mieszkańców, najwięcej w spisach. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+**XII 1897** — Powstaje związek byłych żołnierzy. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
+
+**1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
 **29 V 1922** — Pożar pięciu zagród. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333831)
 
@@ -348,7 +392,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Johann Sieg** — handlarz desek, okradziony w 1848 roku
 
-**Schultz** — proboszcz od 1885 roku
+**August Schultz** — proboszcz od 1885 roku, wcześniej w Bawarii
+
+**Joseph Frydrychowicz** — nauczyciel, nagrodzony za drzewa owocowe
+
+**Franz Sengpiel i Josef Klemp** — nauczyciel z Elbląga i lekarz, urodzeni we wsi
 
 **Johann i Anton Wollschlägerowie** — żołnierze rezerwy, 1885 rok
 
@@ -655,6 +703,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 64. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
    Volkssturm powiatu Schlochau: Michael Stolpmann, ur. 5 IX 1895, „Fickfier”; Polska, II 1945. — Odczyt ze skanu · XII 2026
+
+65. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1838](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n46) · DE  
+   S. 45: lista maturzystów. — Odczyt ze skanu · XII 2026
+
+66. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n31) · DE  
+   S. 32: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+67. [Der Wendelstein (Rosenheim), nr 187, 19 VIII 1894, dział ogłoszeń](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176) · DE  
+   Nekrolog: August Schultz, proboszcz w Eickfier, dawniej beneficjat w Kreuzpullach, zmarł 16 VIII 1894 w 75. roku życia, po siedmiu miesiącach choroby serca. Podpisał Franz Schultz z Osterwick w powiecie chojnickim. — Odczyt ze skanu · XII 2026
+
+68. [Der Gesellige (Grudziądz), nr 194, 21 VIII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_194_247446/page/n2/mode/1up) · DE  
+   „Schlochau, 19. August”: 16 sierpnia zmarł proboszcz Schultz w Eickfier, urodzony w powiecie tucholskim; w czasie ustaw majowych długo pracował w Bawarii. — Odczyt ze skanu · XII 2026
+
+69. [Freisinger Tagblatt, nr 75, 1 IV 1884](https://www.digitale-sammlungen.de/de/view/bsb11483285?page=446) · DE  
+   Wiadomości diecezjalne: beneficjat i ekspozyt w Kreuzpullach, ks. Augustin Schulz, zwolniony na własną prośbę ze służby w archidiecezji. — Odczyt ze skanu · XII 2026
+
+70. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Eickfier, 1110 mieszkańców, 120 wyjeżdżających na roboty, 10,8 procent, piąte miejsce na liście. — Odczyt ze skanu · XII 2026
+
+71. [Der Gesellige (Grudziądz), nr 300, 23 XII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_300_247901/page/n4/mode/1up) · DE  
+   Naczelny prezes prowincji przyznał głównemu nauczycielowi Frydrychowiczowi w Eickfier 40 marek nagrody za krzewienie sadownictwa. — Odczyt ze skanu · XII 2026
+
+72. [Der Gesellige (Grudziądz), nr 289, 10 XII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) · DE  
+   Nauczyciel Hacker założył w Eickfier związek byłych żołnierzy; z około 66 byłych żołnierzy we wsi wstąpiło 36. — Odczyt ze skanu · XII 2026
+
+73. [Der Gesellige (Grudziądz), nr 143, 22 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250) · DE  
+   Zjazd związków byłych żołnierzy powiatu człuchowskiego w Stegers; wśród uczestników związek z Eickfier. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Zur Geschichte der Elbinger Lehrerbildungsanstalten, Zeitschrift für Ostforschung, 1990](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391) · DE  
+   S. 377: Franz Sengpiel, urodzony w 1879 roku w Eickfier (Kr. Schlochau), nauczyciel w zakładzie kształcenia nauczycieli w Elblągu, kurs rysunku i robót ręcznych w Berlinie. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [J. Klemp, rozprawa doktorska z medycyny, Berlin 1941](https://archive.org/details/IA40153504_0178/page/n29/mode/1up) · DE  
+   Życiorys: Josef Klemp, urodzony 22 X 1913 w Eickfier, Kr. Schlochau, syn rolnika Franza Klempa i Mathilde z domu Wollschläger; doktorat 17 IX 1941. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
+   S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
