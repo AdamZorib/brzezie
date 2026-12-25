@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Dwieście talarów i puste pola
 
-Brzezie leży przy szosie z Człuchowa do Białego Boru, na północy gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do Białego Boru, na północy gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Dwaj założyciele
 
