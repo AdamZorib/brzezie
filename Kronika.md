@@ -10,7 +10,7 @@ Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) 
 
 30 czerwca 1590 roku Marcus Wulschleger i Niclas Blancke kupili w Człuchowie urząd sołtysa. [Starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Stanisław Latalski nazwał ich pracowitymi i zaradnymi. Zapłacili gotówką 200 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Każdy dostał trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka). [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W zamian mieli znaleźć „dobrych ludzi” na 54 dalsze włóki. Osadnicy przez osiem lat nic nie płacili. Sołtysi mogli łowić ryby w okolicznych wodach, ale tylko do połowy i na własny stół. Druga połowa należała do zamku w Czarnem. Tego samego dnia dwaj inni gospodarze kupili prawo do założenia sąsiedniej [Pieniężnicy](https://adamzorib.github.io/pienieznica/). [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W zamian mieli znaleźć „dobrych ludzi” na 54 dalsze włóki. Osadnicy przez osiem lat nic nie płacili. Sołtysi mogli łowić ryby w okolicznych wodach, ale tylko do połowy i na własny stół. Druga połowa należała do zamku w Czarnem. Tego samego dnia dwaj inni gospodarze kupili prawo do założenia sąsiedniej Pieniężnicy. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„W Nowej Wsi, zwanej Brieskakus”](assets/przywilej1590.webp)
 
@@ -98,7 +98,7 @@ Fragment opisu zbrodni w czasopiśmie prawniczym z 1860 roku. [16](https://ww
 
 ### Droga z jarmarku
 
-W sierpniu 1861 roku na drodze między Brzeziem a Pieniężnicą znaleziono zabitego rolnika. Sprzedał w Czarnem parę wołów i wracał z pieniędzmi do domu. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75633323) Więcej o tej sprawie jest w kronice Pieniężnicy.
+W sierpniu 1861 roku na drodze między Brzeziem a Pieniężnicą znaleziono zabitego rolnika. Sprzedał w Czarnem parę wołów i wracał z pieniędzmi do domu. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75633323) W lipcu 1862 roku sąd w Chojnicach skazał za to na śmierć robotnika Hardtkego. [63](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) Więcej o tej sprawie jest w [kronice Pieniężnicy](https://adamzorib.github.io/pienieznica/#wyrok1862).
 
 ### Własna parafia
 
@@ -173,6 +173,8 @@ Radzieckie czołgi nadjechały od [Międzyborza](https://adamzorib.github.io/mie
 Koło Brzezia Niemcy uderzyli jeszcze czołgami z boku. Opisał to po latach generał Chariton Chudałow, dowódca radzieckiej dywizji. Według niego major Kryłow sam stanął przy dziale, gdy obsługa ponosiła straty. Został ranny, ale dowodził dalej. Szeregowy Musojew trafił trzy czołgi. [57](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) To relacja jednej strony. Liczb nie da się dziś sprawdzić.
 
 O tym, jak uciekali stąd mieszkańcy, nie znaleźliśmy żadnej relacji.
+
+Na powojennej liście zaginionych jest cieśla Michael Stolpmann, 49 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku. Nazwę wsi wydrukowano tam z błędem, „Fickfier”, ale to najpewniej Eickfier, czyli Brzezie. [64](https://archive.org/details/vc-vermiss/page/n5)
 
 ## 1945–1989 · Wołowe Lasy
 
@@ -647,6 +649,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+63. [Thorner Wochenblatt (Toruń), nr 95, 14 VIII 1862](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2) · DE  
+   „Von der westpreußisch-pommerschen Grenze”, 7 sierpnia: robotnik dniówkowy Hardtke z Georgendorfu skazany w Chojnicach na śmierć za mord rabunkowy między Brzeziem a Pieniężnicą z sierpnia 1861 roku. Tę samą wiadomość podała Danziger Zeitung nr 1436, 9 VIII 1862. — Odczyt ze skanu · XII 2026
+
+64. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
+   Volkssturm powiatu Schlochau: Michael Stolpmann, ur. 5 IX 1895, „Fickfier”; Polska, II 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
