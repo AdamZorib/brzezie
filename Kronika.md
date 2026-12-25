@@ -30,7 +30,7 @@ Zboże wożono do młyna. Od 1635 roku mełł je mieszkańcom Mikołaj Hinz z 
 
 ### Kazanie z książki
 
-W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była luterańska. Katolikiem był tylko karczmarz. Kościół należał do parafii w [Koczale](https://adamzorib.github.io/koczala/). Kiedy proboszcz stamtąd nie przyjeżdżał, ludziom czytał kazanie nauczyciel, też luteranin. Wizytator kazał go wymienić. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była luterańska. Katolikiem był tylko karczmarz. Kościół należał do parafii w Koczale. Kiedy proboszcz stamtąd nie przyjeżdżał, ludziom czytał kazanie nauczyciel, też luteranin. Wizytator kazał go wymienić. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 ### Pięciu z dwudziestu czterech
 
@@ -76,6 +76,12 @@ Bagno leży na północ od wsi, młyn See Mühle na zachód. [5](http://maps.map
 
 Dzisiejszy kościół stanął w 1812 roku, po pożarze wsi. Ze starego uratowano ołtarz, ambonę i chrzcielnicę. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) Ściany mają czarne belki i białe pola między nimi.
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Eickfiehr”, czyli szkoła wiejska w Brzeziu. [78](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Uczył w niej może wtedy ojciec Augusta Seegera, o którym jest niżej.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [78](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Przykład z podręcznika
 
 W 1833 roku Brzezie i Pieniężnica trafiły do podręcznika jako przykład wsi z bardzo złą ziemią. Ludzie oddawali tu całą słomę bydłu. Pod krowy ścielili torf i mech. Tylko tak mieli dość nawozu na pola. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243) W 1858 roku obie wsie założyły spółkę do osuszania bagien. [17](https://www.digitale-sammlungen.de/de/view/bsb11001852?page=528)
@@ -120,6 +126,16 @@ Dwanaście lat później Karl Kaerger wydał książkę o ludziach, którzy co 
 
 Hasło w urzędowej książce o poczcie Rzeszy. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
+### Czterech, którzy nie posłuchali
+
+Jesienią 1873 roku wybierano posłów do pruskiego sejmu. Najpierw każda okolica wybierała elektorów, a dopiero oni głosowali na posła. Kandydował landrat von Oven z Człuchowa. Po wyborach do Berlina przyszły skargi, że urzędnicy kupowali głosy obietnicami. [W Koczale](https://adamzorib.github.io/koczala/#glosy) chodziło o pensję dla nauczyciela. „Podobne obietnice i upomnienia” miały paść także w Brzeziu. Jakie, skarga nie mówi. [77](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
+Komisja sejmowa zajrzała do list. Głosowano 4 listopada w Chojnicach. Czterech elektorów z Brzezia i tak nie poparło landrata. Sprawę więc odłożono. [77](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Ich nazwisk w druku nie ma.
+
+![I tak nie zagłosowali](assets/nie-posluchali-1874.webp)
+
+Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [77](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
 ### Bramy dla księdza
 
 14 czerwca 1885 roku wieś witała nowego proboszcza. Nazywał się August Schultz. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176) Postawiono kilka bram z napisami. Plebanię i kościół ozdobiono wieńcami. Rano dzieci ze szkoły śpiewały i mówiły wiersze. O dziesiątej ruszyła procesja, a [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) przyjechał z dokumentem. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
@@ -136,7 +152,7 @@ Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono 
 
 ### Znowu Wollschlägerowie
 
-W 1885 roku sąd szukał żołnierzy rezerwy, którzy wyjechali bez pozwolenia. Na liście są dwaj z Brzezia: ułan Johann Wollschläger i Anton Wollschläger. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
+W maju 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy na 50 marek albo dziesięć dni aresztu, najpewniej za to, że wyjechali z kraju bez pozwolenia. Trzej byli z Brzezia: ułan Johann Franz Wollschläger, kołodziej Anton Wollschläger i robotnik Hermann Franz Röske. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
 
 ### Lata w Bawarii
 
@@ -302,6 +318,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1812** — Po pożarze staje nowy kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
+**1823** — Szkoła w Brzeziu zamawia kronikę wydaną w Królewcu. [78](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+
 **1833** — Wieś w podręczniku o złej ziemi. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243)
 
 **26 VIII 1848** — Johann Sieg traci konie i wóz. [15](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=857)
@@ -315,6 +333,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1863–1864** — Brzezie zostaje osobną parafią. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 **1 VI 1873** — We wsi działa poczta. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81646029)
+
+**4 XI 1873** — Czterech elektorów nie popiera landrata. [77](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 **14 VI 1885** — Powitanie księdza Schultza. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
 
@@ -739,6 +759,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
    S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
+
+77. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) · DE  
+   S. 3: obietnice i upomnienia dla gmin Eickfiehr i Stegers; czterech elektorów z Brzezia nie poparło landrata. — Odczyt ze skanu · XII 2026
+
+78. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Eickfiehr”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
