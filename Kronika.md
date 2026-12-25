@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Dwieście talarów i puste pola
 
-Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do Białego Boru, na północy gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do [Białego Boru](https://adamzorib.github.io/bialy-bor/), na północy gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Dwaj założyciele
 
@@ -410,7 +410,7 @@ Na tych polach w 1848 roku zniknęły konie Johanna Siega. [15](https://www.di
 
 Stąd nadjechały czołgi w lutym 1945 roku. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Ma [własną kronikę](https://adamzorib.github.io/miedzyborz/).
 
-**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Brzeziu z mapy
 
