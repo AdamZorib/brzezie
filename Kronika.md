@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Dwieście talarów i puste pola
 
-Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do [Białego Boru](https://adamzorib.github.io/bialy-bor/), na północy gminy Rzeczenica. Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+Brzezie leży przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/) do Białego Boru, na północy gminy Rzeczenica. Do 1945 roku nazywało się Eickfier. To była duża wieś. W 1895 roku mieszkały tu 1204 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Dwaj założyciele
 
@@ -174,11 +174,15 @@ Joseph Frydrychowicz uczył w Brzeziu co najmniej od 1887 roku. [60](https://a
 
 ### Najwięcej ludzi
 
-W 1895 roku Brzezie miało 1204 mieszkańców i 158 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Na północy należał do niego Quaks, jedenaście domów rozrzuconych przy bagnie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) W młynie Seemühl gospodarzył Otto Wenzel. W 1894 roku szukał przez gazetę „dzielnego i uczciwego” młynarczyka. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429)
+W 1895 roku Brzezie miało 1204 mieszkańców i 158 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Na północy należał do niego Quaks, jedenaście domów rozrzuconych przy bagnie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) W młynie Seemühl gospodarzył Otto Wenzel. W 1894 roku szukał przez gazetę „dzielnego i uczciwego” młynarczyka. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429) 14 czerwca 1897 roku spłonęły tam stodoła i obora. Były ubezpieczone. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n4)
 
 ### Dawni żołnierze
 
 W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker namawiał ich, żeby założyli związek. Gazeta napisała, że „wreszcie” się udało. Zapisało się trzydziestu sześciu. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) W czerwcu 1900 roku byli na zjeździe takich związków w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250)
+
+### Gość na cudzym kazaniu
+
+W niedzielę 24 października 1897 roku wieczorem gospodarz Anton Blank z Brzezia poszedł w [Białym Borze](https://adamzorib.github.io/bialy-bor/) do kościoła ewangelickiego. Był katolikiem i trochę wypił. Pastor mówił w kazaniu o katolickim proboszczu, który został ewangelikiem. Blank wstał z ławki i zaczął krzyczeć. Kościelny go wyprowadził. Blank wrócił i bił laską na oślep, a ludzi wyzywał. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) Czy go ukarano, nie wiemy.
 
 ### Pierwsze miejsce
 
@@ -351,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1895** — 1204 mieszkańców, najwięcej w spisach. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **XII 1897** — Powstaje związek byłych żołnierzy. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
+
+**24 X 1897** — Gospodarz Blank przerywa kazanie w Białym Borze. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
 
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
@@ -772,6 +778,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [„Der Gesellige”, Grudziądz, nr 204, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2) · DE  
    Wiadomość znad granicy pomorskiej z 29 sierpnia: związek hodowli koni — Odczyt ze skanu · XII 2026
+
+80. [„Der Gesellige”, Grudziądz, nr 253, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) · DE  
+   Wiadomość z Białego Boru z 25 października: awantura w kościele — Odczyt ze skanu · XII 2026
+
+81. [„Der Gesellige”, Grudziądz, nr 139, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n4) · DE  
+   Wiadomość z Białego Boru z 15 czerwca: pożar w Seemühl — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
