@@ -216,6 +216,14 @@ W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównan
 
 Brzezie, czyli Eickfier, na czele listy dużych wsi z katolikami mówiącymi po niemiecku. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
+### Wikary dostaje parafię
+
+W lipcu 1911 roku naczelnik całej prowincji wskazał nowego proboszcza dla Brzezia. Wybrał Georga Wediga, wikarego z miasta Neustadt, najpewniej z Wejherowa. W gazecie jest „Hickfier”, a nie „Eickfier”. To najpewniej błąd w druku, bo powiat się zgadza. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272/page/n5) Kiedy przyjechał i jak długo został, nie wiemy.
+
+![„Hickfier” zamiast „Eickfier”](assets/u_wedig1911.webp)
+
+Najpewniej błąd w druku. Eickfier to dawna nazwa Brzezia. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272/page/n5)
+
 ### Droga do Pieniężnicy
 
 Na początku czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do Brzezia. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
@@ -417,6 +425,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1900** — Grzywna dla nauczyciela za listy o żandarmie. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
 
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+**VII 1911** — Wikary Georg Wedig dostaje parafię w Brzeziu. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272/page/n5)
 
 **X 1912** — Gazeta prostuje, że pomyliła Eickfier z Eichfier. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_247_166745/page/n5)
 
@@ -884,6 +894,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Die Presse”, Toruń, nr 67, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5) · DE  
    Wiadomość ze Złotowa z 17 marca: wypadek przy młóceniu w Eickfier — Odczyt ze skanu · XII 2026
+
+94. [„Die Presse”, Toruń, nr 174, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272/page/n5) · DE  
+   Wiadomość z Pelplina z 21 lipca: nowy proboszcz dla Brzezia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
