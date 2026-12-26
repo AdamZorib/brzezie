@@ -378,7 +378,7 @@ W styczniu 1972 roku gazeta pisała o spółkach wodnych. Dbały o rowy i d
 
 ### Kolarze
 
-W niedzielę 23 kwietnia 1972 roku trasa wyścigu kolarskiego prowadziła przez Brzezie. Start i meta były w Miastku. Seniorzy i juniorzy jechali 73 kilometry, przez [Koczałę](https://adamzorib.github.io/koczala/), Brzezie i [Biały Bór](https://adamzorib.github.io/bialy-bor/). [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71684) [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685) Razem z młodszymi, którzy mieli krótszą trasę, wystartowało ponad dziewięćdziesięciu zawodników. Najszybsi seniorzy potrzebowali trochę ponad dwóch godzin. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
+W niedzielę 23 kwietnia 1972 roku trasa wyścigu kolarskiego prowadziła przez Brzezie. Start i meta były w Miastku. Seniorzy i juniorzy jechali 73 kilometry, przez [Koczałę](https://adamzorib.github.io/koczala/), Brzezie i [Biały Bór](https://adamzorib.github.io/bialy-bor/). [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71684) [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685) Razem z młodszymi, którzy mieli krótszą trasę, wystartowało ponad dziewięćdziesięciu zawodników. Najszybsi seniorzy potrzebowali trochę ponad dwóch godzin. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685) O wyścigu najmłodszych piszemy w [kronice Koczały](https://adamzorib.github.io/koczala/#wyscig1972).
 
 ### Spóźnione gazety
 
