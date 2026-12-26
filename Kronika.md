@@ -176,6 +176,10 @@ Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono 
 
 W 1898 roku można już było przyjść na pocztę w Brzeziu i zadzwonić do Człuchowa, Białego Boru i ponad trzydziestu innych miejscowości. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. Gazeta zachęcała: ze wsi da się teraz porozmawiać z lekarzem albo z weterynarzem w mieście. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Brzezie połączono z [Pieniężnicą](https://adamzorib.github.io/pienieznica/) i [Koczałą](https://adamzorib.github.io/koczala/#zwiazki1889). Przewodniczył Trabandt z Hamru, a zastępował go Gehrke z Pieniężnicy. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Kupiec szuka gospody
 
 W lutym 1894 roku w gazecie z Grudziądza ukazało się ogłoszenie matrymonialne. Kupiec, katolik, miał 3000 marek majątku. Chciał się wżenić w dobrze prosperującą gospodę. Mógł też taką gospodę po prostu wydzierżawić. Nazwiska nie podał. Listy miały czekać na poczcie w Brzeziu pod znakiem „B. K. 100”. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3) W ogłoszeniu stoi „Eickfier” w Prusach Zachodnich, bez powiatu, więc to najpewniej Brzezie. Czy ktoś odpisał, nie wiemy.
@@ -370,6 +374,8 @@ Na powojennej liście zaginionych jest cieśla Michael Stolpmann, 49 lat. Służ
 
 W marcu 1947 roku urzędowy dziennik wydrukował listę zakładów. Po niemiecku gmina nazywa się tam Eickfier, po polsku „Wołowe Lasy”. [37](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c) W kwietniu wieś nazywała się już Brzezie. [38](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Skąd wzięły się wołowe lasy, nikt nie wyjaśnił. Może to pomyłka. Tak nazywano po polsku inną wieś, Eichfier koło Wałcza.
 
+Lista z marca 1947 roku to „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. Z Brzezia są na niej dwie stolarnie, A. Sengpiela i Johana Sprawkego, oraz stacja benzynowa Rudolfa Kasparsky’ego przy szosie. [139](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Sengpiel nazywał się też nauczyciel z Elbląga, urodzony tu w 1879 roku. [76](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391) Czy byli rodziną, nie wiemy.
+
 ### Pół na pół
 
 We wrześniu 1947 roku mieszkało tu 86 rodzin polskich i 83 ukraińskie. Ukraińców przywieziono w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [40](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Brzezie było wtedy siedzibą [gminy](https://adamzorib.github.io/czarne/slownik.html#gmina), a po 1954 roku [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). [39](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [41](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
@@ -508,6 +514,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 IX 1885** — Wielka burza. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
 
+**24 I 1889** — Rolnicy z Brzezia, Pieniężnicy i Koczały mają razem kupować nawozy. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **II 1894** — Kupiec chce się wżenić w gospodę. Listy na pocztę w Eickfier, najpewniej w Brzeziu. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3)
 
 **II 1894** — Dwudziestolatek z Brzezia budzi się zdrowy po długim śnie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N7QDIPGNOGZA2LJMDGDAF5QTTHCQZN5H?issuepage=5)
@@ -606,7 +614,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| przed 1867 | 1173 | 132 domy. 942 katolików, 219 ewangelików. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1864 | 1173 | 132 domy. 942 katolików, 219 ewangelików. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
 | 1867 | 1142 | Spis powszechny. [61](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 1155 | 145 domów. We wsi 1117 osób, w osadach Grenzort i Petershof 38. 985 katolików, 157 ewangelików, 13 Żydów. [61](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1878 | 1189 | Według książki o poczcie. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88) |
@@ -1171,6 +1179,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ARVYFDOM6MJ24OYMA3KP6KSAF2DSD64S?issuepage=33) · DE  
    S. 33, rejestr spółdzielni sądu w Białym Borze, 17 II 1923: nauczyciela Michaelisa zastąpił Johann Sengpiel II. — Odczyt ze skanu · XII 2026
+
+139. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: tytuł i termin 30 dni; s. 176, nr 4589 i 4590: stolarnie, A. Sengpiel i Sprawke Johan, „Eickfier/Wołowe Lasy”; s. 186, nr 4813: stacja benzynowa, Rudolf Kasparsky. — Odczyt ze skanu · XII 2026
+
+140. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W dziewiątym Eickfier (Brzezie), Pieniężnica i Koczała. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
