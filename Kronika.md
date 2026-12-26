@@ -136,6 +136,8 @@ Dwanaście lat później Karl Kaerger wydał książkę o ludziach, którzy co 
 
 Hasło w urzędowej książce o poczcie Rzeszy. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
+W czerwcu 1910 roku gazeta podała, że państwową odznakę honorową dostał Albert Patzwahl z Brzezia. Przedtem był w Jastrowiu. Pomagał pilnować przejazdu kolejowego. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_127_165240/page/n6)
+
 ### Czterech, którzy nie posłuchali
 
 Jesienią 1873 roku wybierano posłów do pruskiego sejmu. Najpierw każda okolica wybierała elektorów, a dopiero oni głosowali na posła. Kandydował landrat von Oven z Człuchowa. Po wyborach do Berlina przyszły skargi, że urzędnicy kupowali głosy obietnicami. [W Koczale](https://adamzorib.github.io/koczala/#glosy) chodziło o pensję dla nauczyciela. „Podobne obietnice i upomnienia” miały paść także w Brzeziu. Jakie, skarga nie mówi. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
@@ -968,6 +970,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Raport o stanie Gminy Rzeczenica za 2025 rok, wydatki na zabytki](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=45) · PL  
    Kościół w Brzeziu: remont dachu 195 118 zł, konserwacja stropu 222 611 zł. — Sprawdzono ze źródłem · XII 2026
+
+108. [„Die Presse”, Toruń, nr 127, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_127_165240/page/n6) · DE  
+   Lista odznaczonych: Albert Patzwahl z Brzezia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
