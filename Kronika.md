@@ -36,9 +36,9 @@ W 1646 roku wieś miała już kościół. Wiemy to dzięki sprawie z [Białego
 
 W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była luterańska. Katolikiem był tylko karczmarz. Kościół należał do parafii w Koczale. Kiedy proboszcz stamtąd nie przyjeżdżał, ludziom czytał kazanie nauczyciel, też luteranin. Wizytator kazał go wymienić. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
-### Pięciu z dwudziestu czterech
+### Po wojnie ze Szwedami
 
-W latach 1655–1660 trwała wojna ze Szwedami. W 1664 roku królewscy urzędnicy zapisali: „Bywało gburów 24”. Zostało pięciu. „Drugie gburstwa pusto leżą”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. We wsi mieszkali jeszcze dwaj sołtysi, kowal, dwaj karczmarze, dziewięciu ogrodników i sześciu komorników, czyli ludzi bez własnego domu. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W latach 1655–1660 trwała wojna ze Szwedami. W 1664 roku królewscy urzędnicy zapisali: „Bywało [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) 24”. Zostało pięciu. „Drugie gburstwa pusto leżą”. We wsi mieszkali jeszcze dwaj sołtysi, kowal, dwaj karczmarze, dziewięciu ogrodników i sześciu komorników, czyli ludzi bez własnego domu. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz jest gburów pięciu”](assets/wies1664.webp)
 
@@ -52,11 +52,11 @@ Zamiast codziennej pracy na zamek każdy gospodarz miał płacić 24 złote rocz
 
 Osiem lat wcześniej gospodarzy było pięciu. Umowa wymienia już szesnastu, wszystkich z nazwiska. Pięciu z nich to Wolslegerowie, tak samo jak sołtys. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) To najpewniej potomkowie założyciela z 1590 roku.
 
-W 1696 roku spisano nową umowę, na trzy lata. Puste gospodarstwa nadal stały puste, a wieś miała płacić zamkowi także za nie: 20 złotych od każdego. Do Gdańska trzeba było wozić już cztery łaszty żyta. Mieszkańcy poskarżyli się za to na miarę, którą ksiądz mierzył swoją daninę, i wróciła dawna. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
-
 ![Szesnastu z nazwiska](assets/umowa1672.webp)
 
 Pięciu z nich nazywa się Wolsleger albo Wulsleger. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1696 roku spisano nową umowę, na trzy lata. Puste gospodarstwa nadal stały puste, a wieś miała płacić zamkowi także za nie: 20 złotych od każdego. Do Gdańska trzeba było wozić już cztery łaszty żyta. Mieszkańcy poskarżyli się za to na miarę, którą ksiądz mierzył swoją daninę, i wróciła dawna. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Dom przy szosie
 
@@ -150,15 +150,13 @@ Dwanaście lat później Karl Kaerger wydał książkę o ludziach, którzy co 
 
 Hasło w urzędowej książce o poczcie Rzeszy. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
-W czerwcu 1910 roku gazeta podała, że państwową odznakę honorową dostał Albert Patzwahl z Brzezia. Przedtem był w Jastrowiu. Pomagał pilnować przejazdu kolejowego. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_127_165240/page/n6)
-
 ### Dłużnik w Ameryce
 
 W 1882 roku handlarz Abraham Jacoby z Brzezia pozwał Andreasa Wollschlägera o 23 marki. Dłużnik mieszkał wcześniej w Brzeziu, ale zdążył wyjechać do Ameryki. Sąd w Białym Borze wezwał go przez gazetę na październik. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOQCID7YIQPTFPEEIANO4HFAH4CCMMMD?issuepage=7) W tej samej sprawie złożono w sądzie 20 marek. Trzydzieści lat później te pieniądze wciąż leżały w urzędowej kasie i szukano kogoś, kto ma do nich prawo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DL7JTJPF44HUF5DPJD5WYQF6WECQOYCB?issuepage=17)
 
-### Znowu Wollschlägerowie
+### Wyrok na dawnych żołnierzy
 
-W maju 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy na 50 marek albo dziesięć dni aresztu, najpewniej za to, że wyjechali z kraju bez pozwolenia. Trzej byli z Brzezia: ułan Johann Franz Wollschläger, kołodziej Anton Wollschläger i robotnik Hermann Franz Röske. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
+W maju 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy na 50 marek albo dziesięć dni aresztu, najpewniej za to, że wyjechali z kraju bez pozwolenia. Trzej byli z Brzezia: ułan Johann Franz Wollschläger, kołodziej Anton Wollschläger i robotnik Hermann Franz Röske. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Podobnie nazywał się jeden z założycieli wsi.
 
 ### Bramy dla księdza
 
@@ -168,13 +166,19 @@ W maju 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy n
 
 List z Brzezia w gazecie katolickiej z Gdańska. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
 
-Trzy miesiące później nad wsią przeszła burza, „jakiej tu chyba jeszcze nie było”. Przyszła o siódmej wieczorem. Około dziewiątej wróciła i trwała do po dziesiątej. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
-
 ### Telefon
 
-Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134) Szkoła miała wtedy trzy posady nauczycieli. Jesienią na trzecią znów kogoś szukano. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900) Dwa lata później wszystkie były obsadzone. Joseph Frydrychowicz, Emil Völz i Martin Hohenhaus uczyli razem 265 dzieci. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
+25 czerwca 1885 roku wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134)
 
 W 1898 roku można już było przyjść na pocztę w Brzeziu i zadzwonić do Człuchowa, Białego Boru i ponad trzydziestu innych miejscowości. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. Gazeta zachęcała: ze wsi da się teraz porozmawiać z lekarzem albo z weterynarzem w mieście. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+### Wielka burza
+
+18 września 1885 roku nad wsią przeszła burza, „jakiej tu chyba jeszcze nie było”. Przyszła o siódmej wieczorem. Około dziewiątej wróciła i trwała do po dziesiątej. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
+
+### Trzy posady w szkole
+
+W 1885 roku szkoła miała trzy posady nauczycieli. Jesienią na trzecią znów kogoś szukano. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900) Dwa lata później wszystkie były obsadzone. Joseph Frydrychowicz, Emil Völz i Martin Hohenhaus uczyli razem 265 dzieci. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
 ### Nawóz na spółkę
 
@@ -214,11 +218,15 @@ Joseph Frydrychowicz uczył w Brzeziu co najmniej od 1887 roku. [62](https://a
 
 ### Najwięcej ludzi
 
-W 1895 roku Brzezie miało 1204 mieszkańców i 158 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Na północy należał do niego Quaks, jedenaście domów rozrzuconych przy bagnie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [58](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) W młynie Seemühl gospodarzył Otto Wenzel. W 1894 roku szukał przez gazetę „dzielnego i uczciwego” młynarczyka. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429) 14 czerwca 1897 roku spłonęły tam stodoła i obora. Były ubezpieczone. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n4)
+W 1895 roku Brzezie miało 1204 mieszkańców i 158 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Na północy należał do niego Quaks, jedenaście domów rozrzuconych przy bagnie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [58](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+
+### Młyn Seemühl
+
+W młynie Seemühl gospodarzył Otto Wenzel. W 1894 roku szukał przez gazetę „dzielnego i uczciwego” młynarczyka. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429) 14 czerwca 1897 roku spłonęły tam stodoła i obora. Były ubezpieczone. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n4)
 
 ### Pieniądze na harmonium
 
-W 1895 roku na 1204 mieszkańców Brzezia było 186 ewangelików. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Kościół we wsi był katolicki. W listopadzie gazeta podała, że ewangelicy z Eickfier dostali 30 albo 40 marek na harmonium, instrument podobny do małych organów. Pieniądze przysłał z Gdańska kobiecy związek, który wspierał ubogie gminy ewangelickie. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_268_257592/page/n1) Gazeta nie podała powiatu, ale to najpewniej nasza wieś. Gdzie stanął instrument, nie wiemy.
+W 1895 roku w Brzeziu było 186 ewangelików. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Kościół we wsi był katolicki. W listopadzie gazeta podała, że ewangelicy z Eickfier dostali 30 albo 40 marek na harmonium, instrument podobny do małych organów. Pieniądze przysłał z Gdańska kobiecy związek, który wspierał ubogie gminy ewangelickie. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_268_257592/page/n1) Gazeta nie podała powiatu, ale to najpewniej nasza wieś. Gdzie stanął instrument, nie wiemy.
 
 We wrześniu 1898 roku podobny związek z powiatu człuchowskiego zebrał się w [Przechlewie](https://adamzorib.github.io/przechlewo/). Swoje dary przeznaczył dla trzech gmin. Jedną z nich było Brzezie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
@@ -230,19 +238,19 @@ Wiosną 1897 roku na polach Brzezia pracowali dwaj geometrzy. Stali z mapą pr
 
 Wiadomość z gazety. „Feldmark von Eickfier” to pola Brzezia. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HUQS24HBWRY5PA6LXYUVOLXLZP2I4LG?issuepage=2)
 
-### Dawni żołnierze
-
-W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker namawiał ich, żeby założyli związek. Gazeta napisała, że „wreszcie” się udało. Zapisało się trzydziestu sześciu. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) W czerwcu 1900 roku byli na zjeździe takich związków w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250)
-
 ### Gość na cudzym kazaniu
 
 W niedzielę 24 października 1897 roku wieczorem gospodarz Anton Blank z Brzezia poszedł w [Białym Borze](https://adamzorib.github.io/bialy-bor/) do kościoła ewangelickiego. Był katolikiem i trochę wypił. Pastor mówił w kazaniu o katolickim proboszczu, który został ewangelikiem. Blank wstał z ławki i zaczął krzyczeć. Kościelny go wyprowadził. Blank wrócił i bił laską na oślep, a ludzi wyzywał. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) Czy go ukarano, nie wiemy.
 
+### Dawni żołnierze
+
+W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker namawiał ich, żeby założyli związek. Gazeta napisała, że „wreszcie” się udało. Zapisało się trzydziestu sześciu. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) W czerwcu 1900 roku byli na zjeździe takich związków w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250)
+
 ### Dwa listy o żandarmie
 
-Joseph Frydrychowicz, ten od drzew owocowych, był już głównym nauczycielem, czyli kierował szkołą. W dwóch listach ciężko obraził miejscowego żandarma. W styczniu 1900 roku gazeta podała wyrok sądu w Chojnicach: 50 marek grzywny albo dziesięć dni więzienia. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
+Nauczyciel Joseph Frydrychowicz, nagrodzony w 1894 roku za drzewa owocowe, był już głównym nauczycielem, czyli kierował szkołą. W dwóch listach ciężko obraził miejscowego żandarma. W styczniu 1900 roku gazeta podała wyrok sądu w Chojnicach: 50 marek grzywny albo dziesięć dni więzienia. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
 
-Za drzewa dostał kiedyś 40 marek, więc grzywna była wyższa od nagrody. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_300_247901/page/n4/mode/1up) Do kogo pisał i o co poszło, gazeta nie podała.
+Do kogo pisał i o co poszło, gazeta nie podała.
 
 ### Komórka bez okien
 
@@ -258,11 +266,15 @@ W marcu 1906 roku sąd w [Białym Borze](https://adamzorib.github.io/bialy-bor
 
 Sąd w Białym Borze wpisuje do rejestru wspólną firmę braci, 12 marca 1906 roku. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NHVOPEJOCEJXS2UKBTTCKQOD5CJRSDZ?issuepage=27)
 
-### Dziesięcioro i dwieście
+### Skarga na lekcje religii
 
 Pod koniec 1909 roku katolicka gazeta z Gdańska porównała dwie sąsiednie miejscowości. W Białym Borze było dziewięcioro katolickich dzieci i nikt nie chciał zapłacić za ich lekcje religii. W Brzeziu było odwrotnie. Najwyżej dziesięcioro ewangelickich dzieci miało własnego nauczyciela, a na ponad dwieście katolickich przypadało dwóch. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3FA6HTZPSPWYLJFEYOKEBAVRADRMBBA?issuepage=9) Znamy tylko głos strony katolickiej, która się skarżyła.
 
-### Pierwsze miejsce
+### Odznaka Alberta Patzwahla
+
+W czerwcu 1910 roku gazeta podała, że państwową odznakę honorową dostał Albert Patzwahl z Brzezia. Przedtem był w Jastrowiu. Pomagał pilnować przejazdu kolejowego. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_127_165240/page/n6)
+
+### Katolicy mówiący po niemiecku
 
 W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównano duże wsie w Prusach Zachodnich, te powyżej tysiąca mieszkańców. Brzezie wyszło na pierwszym miejscu: prawie dziewięciu na dziesięciu mieszkańców to byli katolicy mówiący po niemiecku. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
@@ -320,7 +332,7 @@ Wiadomość z Czarnego w gazecie z Bydgoszczy. [32](https://archive.org/detai
 
 ### Większy kościół
 
-Dwa lata później, 27 kwietnia 1924 roku, poświęcono powiększony kościół. Dobudowano dwie nawy boczne i kruchtę. Z tego czasu są też organy. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+27 kwietnia 1924 roku poświęcono powiększony kościół. Dobudowano dwie nawy boczne i kruchtę. Z tego czasu są też organy. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 ![Kościół na dawnej fotografii](assets/kosciol1927.webp)
 
@@ -334,13 +346,7 @@ W 1887 roku szkoła w Brzeziu była katolicka. [62](https://archive.org/detai
 
 Szkoła w Eickfier w urzędowym spisie. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
-### Nauczyciel i lekarz
-
-Franz Sengpiel urodził się w Brzeziu w 1879 roku. Skończył szkołę dla nauczycieli w Kościerzynie i kurs rysunku w Berlinie. Potem sam kształcił przyszłych nauczycieli w Elblągu. [76](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391)
-
-Josef Klemp urodził się tu 22 października 1913 roku, w rodzinie rolnika. Matka była z domu Wollschläger. We wrześniu 1941 roku został w Berlinie doktorem medycyny. [77](https://archive.org/details/IA40153504_0178/page/n29/mode/1up) Nazwisko matki nosił też człowiek, który trzysta pięćdziesiąt lat wcześniej zakładał wieś. Czy to ta sama rodzina, nie wiemy.
-
-### Trzydzieści sześć par
+### Zakład o kiełbaski
 
 W czerwcu 1930 roku gazeta spod Hamburga opisała zakład z Brzezia. Ceglarz Plinski założył się, że w kwadrans zje 36 par kiełbasek. Zjadł je w jedenaście minut. O co się założył, gazeta nie podała. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8) Nie podała też powiatu. W tej samej prowincji leżał Eichfier koło Wałcza, ale nazwa jest napisana tak, jak pisano Brzezie, więc to najpewniej nasza wieś.
 
@@ -352,13 +358,19 @@ Wiadomość w gazecie spod Hamburga, czerwiec 1930 roku. [120](https://www.deu
 
 Przed wojną w Brzeziu było około 62 gospodarstw i 80 domów robotników oraz rzemieślników. Jedna część wsi nazywała się „Krumme Seite”, Krzywa Strona. W 1939 roku wieś miała 912 mieszkańców, prawie trzystu mniej niż w 1895. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-### Zella i Franz
+### Nauczyciel i lekarz
+
+Franz Sengpiel urodził się w Brzeziu w 1879 roku. Skończył szkołę dla nauczycieli w Kościerzynie i kurs rysunku w Berlinie. Potem sam kształcił przyszłych nauczycieli w Elblągu. [76](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391)
+
+Josef Klemp urodził się tu 22 października 1913 roku, w rodzinie rolnika. Matka była z domu Wollschläger. We wrześniu 1941 roku został w Berlinie doktorem medycyny. [77](https://archive.org/details/IA40153504_0178/page/n29/mode/1up) Podobnie nazywał się jeden z założycieli wsi. Czy to ta sama rodzina, nie wiemy.
+
+### Zella Neumann i Franz Lissner
 
 Zella Neumann urodziła się w Brzeziu 3 marca 1880 roku. Była Żydówką. Wiosną 1940 roku trzymano ją w obozie przejściowym w Poznaniu. Wywożono tam ludzi z Piły, gdzie w lutym zebrano Żydów z całej rejencji. 6 kwietnia wywieziono ją stamtąd autobusem. [129](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Potem trafiła do „żydowskiego domu pracy” w Radinkendorf koło Beeskow, pod nadzór gestapo. [130](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) 14 kwietnia 1942 roku wywieziono ją do getta w Warszawie. [131](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Późniejszych wiadomości o niej nie znaleźliśmy.
 
 Franz Lissner nie był Żydem. Był katolikiem, synem krawca. Urodził się w Brzeziu 2 sierpnia 1900 roku. Był murarzem. Po 1925 roku mieszkał w Uetersen pod Hamburgiem. Kilka razy skazano go, między innymi za kradzieże. W kwietniu 1938 roku zabrano go do obozu Buchenwald. Naziści zamykali wtedy ludzi, których nazywali „stroniącymi od pracy”. W 1944 roku skończył się jego kolejny wyrok, ale go nie wypuszczono. Trafił do obozu Neuengamme. Zmarł tam 4 lutego 1945 roku. Miał 44 lata. W papierach obozu wpisano chorobę jelit. Autor opracowania pisze, że nie jest to pewne. [132](https://www.spurensuche-kreis-pinneberg.de/spur/franz-leo-lissner-1900-1945-opfer-der-aktion-arbeitsscheu-reich/)
 
-### 25 lutego 1945
+### Walki o wieś
 
 Radzieckie czołgi nadjechały od [Międzyborza](https://adamzorib.github.io/miedzyborz/). W Brzeziu trafiły na silny opór. Dowódca wysłał więc batalion, który objechał wieś i uderzył od zachodu. Wieczorem brygada była już pod Białym Borem. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Tak opisała to gazeta w czterdziestą rocznicę. Inne kalendarium podaje, że wieś zajęto 27 lutego. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Może czołgi przejechały pierwsze, a piechota przyszła później.
 
@@ -374,7 +386,9 @@ Na powojennej liście zaginionych jest cieśla Michael Stolpmann, 49 lat. Służ
 
 W marcu 1947 roku urzędowy dziennik wydrukował listę zakładów. Po niemiecku gmina nazywa się tam Eickfier, po polsku „Wołowe Lasy”. [37](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c) W kwietniu wieś nazywała się już Brzezie. [38](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Skąd wzięły się wołowe lasy, nikt nie wyjaśnił. Może to pomyłka. Tak nazywano po polsku inną wieś, Eichfier koło Wałcza.
 
-Lista z marca 1947 roku to „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. Z Brzezia są na niej dwie stolarnie, A. Sengpiela i Johana Sprawkego, oraz stacja benzynowa Rudolfa Kasparsky’ego przy szosie. [139](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Sengpiel nazywał się też nauczyciel z Elbląga, urodzony tu w 1879 roku. [76](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391) Czy byli rodziną, nie wiemy.
+### Dwie stolarnie i stacja benzynowa
+
+W marcu 1947 roku ogłoszono też „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. Z Brzezia są na niej dwie stolarnie, A. Sengpiela i Johana Sprawkego, oraz stacja benzynowa Rudolfa Kasparsky’ego przy szosie. [139](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Sengpiel nazywał się też nauczyciel z Elbląga, urodzony tu w 1879 roku. [76](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391) Czy byli rodziną, nie wiemy.
 
 ### Pół na pół
 
@@ -388,13 +402,13 @@ W lipcu 1967 roku w Trzmielewie koło Brzezia stanęły namioty dla 1500 harc
 
 W sierpniu 1967 roku mieszkanka Brzezia poskarżyła się gazecie, że w sklepie nie ma smoły. Spółdzielnia z Rzeczenicy tłumaczyła się w kilku pismach. Nie ma zbiornika. Nie ma beczek. Jest kłopot z transportem. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66983)
 
-We wrześniu przyjechał kontroler z Koszalina. Smoła była. Leżała w magazynach spółdzielni. Trzeba było jeszcze jednego ostrego pisma i 27 października spółdzielnia napisała, że smoła jest już w sklepie. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66983) Sto lat wcześniej wieś sama nią handlowała. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
+We wrześniu przyjechał kontroler z Koszalina. Smoła była. Leżała w magazynach spółdzielni. Trzeba było jeszcze jednego ostrego pisma i 27 października spółdzielnia napisała, że smoła jest już w sklepie. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66983) W 1878 roku mieszkańcy Brzezia sami handlowali smołą. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
 ### Dwa podania
 
 Stary, chory rolnik miał prawie siedem hektarów i nie mógł już gospodarować. W listopadzie 1967 roku poprosił, żeby państwo przejęło ziemię. Wiosną kazano mu napisać drugie podanie. Sprawę załatwiono w styczniu 1969 roku, po interwencji gazety. Dopiero wtedy dostał rentę. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70036)
 
-### Sto dwadzieścia jeden gospodarstw
+### Pastwisko i rowy
 
 W 1972 roku we wsi było 121 gospodarstw. Prawie każde miało od czterech do sześciu krów. Kółko rolnicze prowadziło wspólne pastwisko. Rolnicy mówili, że bez łąk trudno byłoby związać koniec z końcem. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71824)
 
@@ -410,7 +424,7 @@ W 1986 roku mieszkańcy poskarżyli się, że gazety przychodzą późno. Pocz
 
 ## Od 1989 · Przy drodze numer 25
 
-### Kuwejt
+### Wójt żartuje o ropie
 
 W maju 2002 roku gazeta zapytała wójta gminy Rzeczenica o marzenia. „Niech tryska ropa, zrobimy tu Kuwejt”, zażartował. Dodał, że w Brzeziu ropa jest, ale „za bardzo zasiarczona, aby opłacało się ją wydobywać”. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67381) Śladu wiercenia w innych źródłach nie znaleźliśmy.
 
@@ -422,13 +436,17 @@ Gospodarz hodował ptaki i naprawiał stare wozy, dorożki i sanie. Przyjmowa�
 
 ### Drwale
 
-We wrześniu 2002 roku drwale stanęli do zawodów w Czarnem. Pierwsze, drugie i trzecie miejsce zajęli ludzie z Brzezia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) Następnej wiosny drużyna piłkarska Lider Brzezie wygrała z Gromem [Barkowo](https://adamzorib.github.io/barkowo/) 3:2 i była druga w tabeli. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
-
-W maju 2004 roku Lider prowadził już w swojej grupie klasy B. Miał pięć punktów przewagi. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Jak skończył sezon, nie ustaliliśmy.
+We wrześniu 2002 roku drwale stanęli do zawodów w Czarnem. Pierwsze, drugie i trzecie miejsce zajęli ludzie z Brzezia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
 ### Klocki
 
 W karnawale 2003 roku rodzice przedszkolaków urządzili zabawę dla całej wsi. Zebrali 1132 złote i kupili wielkie klocki. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74541)
+
+### Lider Brzezie
+
+Wiosną 2003 roku drużyna piłkarska Lider Brzezie wygrała z Gromem [Barkowo](https://adamzorib.github.io/barkowo/) 3:2 i była druga w tabeli. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+W maju 2004 roku Lider prowadził już w swojej grupie klasy B. Miał pięć punktów przewagi. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Jak skończył sezon, nie ustaliliśmy.
 
 ### Slalom z ziemniakiem
 
@@ -442,7 +460,9 @@ W bibliotece spotkał trzy dziewczynki, które wybierały książki. Latem chod
 
 Trzy kilometry dalej, w Jezierniku, zobaczył hodowlę danieli w dawnym tartaku. Ludzie pukali się w czoło, kiedy właściciel zaczynał. Potem przynosili zwierzętom chleb. Jeden daniel wszedł kiedyś otwartymi drzwiami do domu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627)
 
-Biblioteka działała tu już wcześniej. W 1989 roku była jedyną filią biblioteki z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909) W 2008 roku wyremontowano ją razem ze świetlicą, za 60 tysięcy złotych. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) Działa nadal. Pod koniec 2025 roku miała 9530 książek i 115 czytelników. [106](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=76)
+### Biblioteka
+
+W 1989 roku biblioteka w Brzeziu była jedyną filią biblioteki z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909) W 2008 roku wyremontowano ją razem ze świetlicą, za 60 tysięcy złotych. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) Działa nadal. Pod koniec 2025 roku miała 9530 książek i 115 czytelników. [106](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=76)
 
 ### Kanalizacja i dożynki
 
@@ -452,11 +472,13 @@ Jesienią 2006 roku kładziono w Brzeziu kanalizację, ponad cztery kilometry 
 
 Uczennica człuchowskiego ogólniaka z Brzezia napisała opowiadanie o chłopaku z poprawczaka. Dała mu tytuł „Guilty”, po angielsku „winny”. W lutym 2005 roku dostała za nie nagrodę starosty na konkursie w [Debrznie](https://adamzorib.github.io/debrzno/), a gazeta wydrukowała fragment. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Wysyłała też opowiadania do różnych gazet. Chwalono je, ale nikt ich nie wydał. W 2007 roku, już jako studentka, zgłosiła się do konkursu pisarki Moniki Sawickiej. „Guilty” trafiło do książki „Demi sec”. Oprócz niej było tam dziewięcioro innych debiutantów. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271)
 
-W listopadzie pisała już coś dłuższego. Tytuł na razie brzmiał „Poszukiwacze zagubionego szczęścia”. W czasie studiów brakowało jej czasu, więc nieraz zapisywała same pomysły, na później. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271) W lipcu 2010 roku gazeta napisała o jej nowej książce. Pieniądze na wydanie dali wójt i starosta. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+W listopadzie 2007 roku pisała już coś dłuższego. Tytuł na razie brzmiał „Poszukiwacze zagubionego szczęścia”. W czasie studiów brakowało jej czasu, więc nieraz zapisywała same pomysły, na później. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271) W lipcu 2010 roku gazeta napisała o jej nowej książce. Pieniądze na wydanie dali wójt i starosta. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
-### Sto dziesięć zdjęć
+### Fotoradar
 
 1 maja 2009 roku przy szosie stanął fotoradar. W trzy godziny zrobił 110 zdjęć. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353) Rekord w Brzeziu to 189 kilometrów na godzinę, tam gdzie wolno 50. Motocyklisty nie ukarano. Zdjęcie zrobiono z przodu, a motocykl ma tablicę z tyłu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624)
+
+### Obwodnica i pas startowy
 
 W 2020 roku zapowiadano obwodnicę. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66669) Na początku lipca 2021 roku drogowcy ogłosili, że umowa na budowę jest podpisana. [99](https://www.gov.pl/web/gddkia-gdansk/rusza-budowa-obwodnicy-brzezia) Od 29 października 2022 roku samochody omijają wieś. [100](https://www.gov.pl/web/gddkia/program-budowy-100-obwodnic---sprawdzamy-postep-prac-xii-2023) Nowa droga ma cztery i pół kilometra i biegnie na południowy zachód od Brzezia. [101](https://www.gov.pl/web/gddkia-gdansk/pomorskie-obwodnice---stan-realizacji)
 
@@ -464,7 +486,7 @@ Przebudowano też cztery kilometry starej szosy po obu stronach obwodnicy, aż d
 
 ### Dziś
 
-W 2021 roku Brzezie miało 418 mieszkańców, a pod koniec 2025 roku 435. [2](https://www.polskawliczbach.pl/wies_Brzezie_rzeczenica_pomorskie) [60](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) Od 1954 roku kościół jest zabytkiem. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) W 2009 roku trafił na listę jedenastu kościołów powiatu, które miano odnowić głównie za unijne pieniądze. Plan obejmował między innymi dolne belki ścian, wieżę, ambonę, chrzcielnicę i ołtarz. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Broszura województwa z 2014 roku wymienia Brzezie wśród miejscowości, w których kościoły odnowiono. [128](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) W 2025 roku z budżetu gminy zapłacono za remont dachu i pierwszy etap konserwacji stropu, razem prawie 418 tysięcy złotych. [107](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=45) Kościół stoi przy samej drodze przez wieś. To ten sam budynek, który w 1885 roku ozdobiono wieńcami na powitanie księdza Schultza, tylko większy. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+W 2021 roku Brzezie miało 418 mieszkańców, a pod koniec 2025 roku 435. [2](https://www.polskawliczbach.pl/wies_Brzezie_rzeczenica_pomorskie) [60](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) Od 1954 roku kościół jest zabytkiem. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) W 2009 roku trafił na listę jedenastu kościołów powiatu, które miano odnowić głównie za unijne pieniądze. Plan obejmował między innymi dolne belki ścian, wieżę, ambonę, chrzcielnicę i ołtarz. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Broszura województwa z 2014 roku wymienia Brzezie wśród miejscowości, w których kościoły odnowiono. [128](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) W 2025 roku z budżetu gminy zapłacono za remont dachu i pierwszy etap konserwacji stropu, razem prawie 418 tysięcy złotych. [107](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=45) Kościół stoi przy samej drodze przez wieś.
 
 ## Kalendarium
 
@@ -506,6 +528,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1861** — Morderstwo na drodze do Pieniężnicy. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75633323)
 
+**VII 1862** — Wyrok śmierci za morderstwo na drodze do Pieniężnicy. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025285_75634036/page/n2)
+
 **1863–1864** — Brzezie zostaje osobną parafią. [22](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=344) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 **1 VI 1873** — We wsi działa poczta. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81646029)
@@ -521,8 +545,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 IX 1885** — Wielka burza. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
 
 **24 I 1889** — Rolnicy z Brzezia, Pieniężnicy i Koczały mają razem kupować nawozy. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
-
-**II 1894** — Kupiec chce się wżenić w gospodę. Listy na pocztę w Eickfier, najpewniej w Brzeziu. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3)
 
 **II 1894** — Dwudziestolatek z Brzezia budzi się zdrowy po długim śnie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N7QDIPGNOGZA2LJMDGDAF5QTTHCQZN5H?issuepage=5)
 
@@ -552,8 +574,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1911** — Wikary Georg Wedig dostaje parafię w Brzeziu. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272/page/n5)
 
-**X 1912** — Gazeta prostuje, że pomyliła Eickfier z Eichfier. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_247_166745/page/n5)
-
 **III 1914** — Śmiertelny wypadek przy młóceniu u Wollschlägera, najpewniej w Brzeziu. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 38 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
@@ -578,6 +598,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 86 rodzin polskich i 83 ukraińskie. [40](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
 
+**1954** — Kościół zostaje zabytkiem. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+
 **VII 1967** — Obóz 1500 harcerzy z Łodzi. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66679)
 
 **27 X 1967** — Spółdzielnia pisze, że smoła jest w sklepie. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66983)
@@ -586,23 +608,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 I 1972** — Gazeta pisze o rowach i małym budżecie spółki wodnej. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71431)
 
-**23 IV 1972** — Wyścig kolarski na trasie przez Brzezie. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71684) [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
-
-**XI 1986** — Poczta przyznaje, że gazety się spóźniały. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452)
-
 **II 1989** — W Brzeziu działa jedyna filia gminnej biblioteki. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
-
-**2 V 2002** — Wójt żartuje o ropie i Kuwejcie. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67381)
 
 **VII 2002** — Gazeta opisuje osadę Nowogródek. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
 **IX 2002** — Trzej drwale z Brzezia na podium. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
-**III 2003** — Przedszkole kupuje wielkie klocki. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74541)
-
-**V 2004** — Lider Brzezie na czele grupy klasy B. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
-
-**lato 2005** — Festyn dla dzieci. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81948)
+**2006** — Budowa kanalizacji. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 **XI 2007** — Gazeta pisze o opowiadaniu studentki z Brzezia w książce. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271)
 
