@@ -448,6 +448,12 @@ Biblioteka działała tu już wcześniej. W 1989 roku była jedyną filią bib
 
 Jesienią 2006 roku kładziono w Brzeziu kanalizację, ponad cztery kilometry rur i trzy przepompownie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) We wrześniu 2010 roku cała gmina zjechała tu na dożynki. Korowód ruszył spod kościoła. Sołectwa ścigały się w toczeniu balotów słomy. W konkursie na wieniec Brzezie było drugie, za Pieniężnicą. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
+### Opowiadanie w książce
+
+Uczennica człuchowskiego ogólniaka z Brzezia napisała opowiadanie o chłopaku z poprawczaka. Dała mu tytuł „Guilty”, po angielsku „winny”. W lutym 2005 roku dostała za nie nagrodę starosty na konkursie w [Debrznie](https://adamzorib.github.io/debrzno/), a gazeta wydrukowała fragment. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Wysyłała też opowiadania do różnych gazet. Chwalono je, ale nikt ich nie wydał. W 2007 roku, już jako studentka, zgłosiła się do konkursu pisarki Moniki Sawickiej. „Guilty” trafiło do książki „Demi sec”. Oprócz niej było tam dziewięcioro innych debiutantów. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271)
+
+W listopadzie pisała już coś dłuższego. Tytuł na razie brzmiał „Poszukiwacze zagubionego szczęścia”. W czasie studiów brakowało jej czasu, więc nieraz zapisywała same pomysły, na później. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271) W lipcu 2010 roku gazeta napisała o jej nowej książce. Pieniądze na wydanie dali wójt i starosta. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
 ### Sto dziesięć zdjęć
 
 1 maja 2009 roku przy szosie stanął fotoradar. W trzy godziny zrobił 110 zdjęć. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353) Rekord w Brzeziu to 189 kilometrów na godzinę, tam gdzie wolno 50. Motocyklisty nie ukarano. Zdjęcie zrobiono z przodu, a motocykl ma tablicę z tyłu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624)
@@ -597,6 +603,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2004** — Lider Brzezie na czele grupy klasy B. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
 **lato 2005** — Festyn dla dzieci. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81948)
+
+**XI 2007** — Gazeta pisze o opowiadaniu studentki z Brzezia w książce. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271)
 
 **1 V 2009** — Fotoradar robi 110 zdjęć w trzy godziny. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353)
 
@@ -1185,6 +1193,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 140. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W dziewiątym Eickfier (Brzezie), Pieniężnica i Koczała. — Odczyt ze skanu · XII 2026
+
+141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271) · PL  
+   S. 9: opowiadanie studentki z Brzezia w książce „Demi sec”. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Dziennik Bałtycki, 18 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) · PL  
+   S. 5: wyniki konkursu literackiego w Debrznie, nagroda specjalna starosty dla uczennicy z Brzezia i fragment opowiadania „Guilty”. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) · PL  
+   S. 15: książka tej samej autorki. Gazeta nazywa ją mieszkanką gminy Rzeczenica. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
