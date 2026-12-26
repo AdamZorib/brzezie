@@ -28,6 +28,10 @@ W 1594 roku Paul Stanke z Rzeczenicy kupił karczmę w nowej wsi. Zapłacił
 
 Zboże wożono do młyna. Od 1635 roku mełł je mieszkańcom Mikołaj Hinz z młyna Hammer. Brał za to tylko pół zwykłej opłaty. W zamian gospodarze oddawali na świętego Marcina po trzy korce żyta. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+### Kościół na wzór
+
+W 1646 roku wieś miała już kościół. Wiemy to dzięki sprawie z [Białego Boru](https://adamzorib.github.io/bialy-bor/#komisarze1646). Spalił się tam kościół i 5 marca komisarze króla kazali mieszczanom go odbudować. Nowy miał być taki jak w Brzeziu. [133](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) Kiedy kościół w Brzeziu powstał i jak wyglądał, nie wiemy.
+
 ### Kazanie z książki
 
 W 1652 albo 1653 roku przyjechał ksiądz wizytator. Prawie cała wieś była luterańska. Katolikiem był tylko karczmarz. Kościół należał do parafii w Koczale. Kiedy proboszcz stamtąd nie przyjeżdżał, ludziom czytał kazanie nauczyciel, też luteranin. Wizytator kazał go wymienić. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
@@ -242,6 +246,14 @@ Wiosną 1900 roku na Żydów w okolicy spadła fala napaści. W Chojnicach za
 
 Gazeta antysemitów napisała, że winne jest „wyzywające zachowanie” Żydów. To też było kłamstwo. Opisał to i wyśmiał dziennik z Berlina. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPAOSZ2HWDVU7UE325AZQ5YADAR7LRMW?issuepage=2) Nazwiska wdowy nie podał. Czy kogoś ukarano, nie wiemy.
 
+### Bracia Gehrke
+
+W marcu 1906 roku sąd w [Białym Borze](https://adamzorib.github.io/bialy-bor/) wpisał do rejestru firmę „Gebr. Gehrke, Seemühl”, czyli „Bracia Gehrke”. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NHVOPEJOCEJXS2UKBTTCKQOD5CJRSDZ?issuepage=27) Czy mieli młyn po Ottonie Wenzlu, nie wiemy. Spółkę rozwiązano, a firmę wykreślono w czerwcu 1911 roku. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NDS32RYMNRFVCAYVGK5P6ORNCT77UQ2W?issuepage=21) Po pierwszej wojnie światowej w Seemühl miała siedzibę spółka, która handlowała drewnem. 12 października 1922 roku ogłoszono jej upadłość. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OZETTK242DGX656NE7MAGNPUYX7LXDPS?issuepage=24) Ostatni termin w tej sprawie wyznaczono na 11 kwietnia 1923 roku. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ARVYFDOM6MJ24OYMA3KP6KSAF2DSD64S?issuepage=34)
+
+![Bracia Gehrke z Seemühl](assets/u_gehrkeseemuhl1906.webp)
+
+Sąd w Białym Borze wpisuje do rejestru wspólną firmę braci, 12 marca 1906 roku. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NHVOPEJOCEJXS2UKBTTCKQOD5CJRSDZ?issuepage=27)
+
 ### Dziesięcioro i dwieście
 
 Pod koniec 1909 roku katolicka gazeta z Gdańska porównała dwie sąsiednie miejscowości. W Białym Borze było dziewięcioro katolickich dzieci i nikt nie chciał zapłacić za ich lekcje religii. W Brzeziu było odwrotnie. Najwyżej dziesięcioro ewangelickich dzieci miało własnego nauczyciela, a na ponad dwieście katolickich przypadało dwóch. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3FA6HTZPSPWYLJFEYOKEBAVRADRMBBA?issuepage=9) Znamy tylko głos strony katolickiej, która się skarżyła.
@@ -292,7 +304,7 @@ Trzynaście razy powtarza się wśród nich Wollschläger, z różną pisownią
 
 ### Kasa na trzy lata
 
-6 marca 1921 roku powstała w Brzeziu kasa oszczędności i pożyczek. Miała też wspólnie kupować rzeczy potrzebne w gospodarstwach i sprzedawać plony. W zarządzie byli nauczyciel Gustav Michaelis oraz gospodarze Franz Roggenbuck i Andreas Schülke. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34) Pod koniec 1922 roku Schülkego zastąpił żandarm Friedrich Hundertmark. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YUUPVMEJ74PX5EMKVG5WIZM2FDOATHXW?issuepage=33) Potem przyszła wielka inflacja. W sierpniu 1924 roku członkowie rozwiązali kasę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRMHWDXG6P4LFBOERNZT7PID36SA4OSH?issuepage=16) Pół roku później skreślono ją z rejestru. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OG5V5QDDQSR32BAAWG2XBVYQBHRUZVZF?issuepage=33) Powodu rejestr nie podaje.
+6 marca 1921 roku powstała w Brzeziu kasa oszczędności i pożyczek. Miała też wspólnie kupować rzeczy potrzebne w gospodarstwach i sprzedawać plony. W zarządzie byli nauczyciel Gustav Michaelis oraz gospodarze Franz Roggenbuck i Andreas Schülke. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34) Pod koniec 1922 roku Schülkego zastąpił żandarm Friedrich Hundertmark. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YUUPVMEJ74PX5EMKVG5WIZM2FDOATHXW?issuepage=33) W lutym 1923 roku na miejsce nauczyciela Michaelisa wpisano gospodarza Johanna Sengpiela. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ARVYFDOM6MJ24OYMA3KP6KSAF2DSD64S?issuepage=33) Potem przyszła wielka inflacja. W sierpniu 1924 roku członkowie rozwiązali kasę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRMHWDXG6P4LFBOERNZT7PID36SA4OSH?issuepage=16) Pół roku później skreślono ją z rejestru. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OG5V5QDDQSR32BAAWG2XBVYQBHRUZVZF?issuepage=33) Powodu rejestr nie podaje.
 
 ### Ogień
 
@@ -452,6 +464,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 V 1599** — Król potwierdza prawa obu sołtysów. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+**5 III 1646** — Kościół w Brzeziu ma być wzorem dla nowego kościoła w Białym Borze. [133](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
+
 **1652–1653** — Wizytator zastaje luterańską wieś. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 **1664** — Zostało pięciu gburów z dwudziestu czterech. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
@@ -516,6 +530,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **wiosna 1900** — Kamienie lecą w dom żydowskiej wdowy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPAOSZ2HWDVU7UE325AZQ5YADAR7LRMW?issuepage=2)
 
+**12 III 1906** — Sąd wpisuje do rejestru firmę braci Gehrke z Seemühl. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NHVOPEJOCEJXS2UKBTTCKQOD5CJRSDZ?issuepage=27)
+
 **XII 1909** — Katolicka gazeta skarży się na nierówne szkoły. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3FA6HTZPSPWYLJFEYOKEBAVRADRMBBA?issuepage=9)
 
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
@@ -531,6 +547,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 III 1921** — Powstaje kasa oszczędności i pożyczek. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34)
 
 **29 V 1922** — Pożar pięciu zagród. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333831)
+
+**12 X 1922** — Upadłość spółki drzewnej z Seemühl. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OZETTK242DGX656NE7MAGNPUYX7LXDPS?issuepage=24)
 
 **27 IV 1924** — Poświęcenie powiększonego kościoła. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
@@ -1135,6 +1153,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Spurensuche Kreis Pinneberg, Franz Leo Lissner](https://www.spurensuche-kreis-pinneberg.de/spur/franz-leo-lissner-1900-1945-opfer-der-aktion-arbeitsscheu-reich/) · DE  
    murarz, ur. 1900 w Brzeziu, katolik; Buchenwald, Neuengamme — Strona internetowa · XII 2026
+
+133. [Łukasz Sikorra, Biały Bór, kościół ewangelicki, atlas poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) · PL  
+   Orzeczenie komisarzy króla z 5 marca 1646 roku, omówione za wydaniem łacińskim: Fontes Towarzystwa Naukowego w Toruniu 11, 1907. Samego wydania nie widzieliśmy. — Strona internetowa · XII 2026
+
+134. [Deutscher Reichsanzeiger, 17 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NHVOPEJOCEJXS2UKBTTCKQOD5CJRSDZ?issuepage=27) · DE  
+   S. 27, sąd w Białym Borze, 12 III 1906: spółka „Gebr. Gehrke, Seemühl”. — Odczyt ze skanu · XII 2026
+
+135. [Deutscher Reichsanzeiger, 17 VI 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NDS32RYMNRFVCAYVGK5P6ORNCT77UQ2W?issuepage=21) · DE  
+   S. 21, sąd w Białym Borze, 3 VI 1911: spółka braci Gehrke rozwiązana, firma wykreślona. — Odczyt ze skanu · XII 2026
+
+136. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 X 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OZETTK242DGX656NE7MAGNPUYX7LXDPS?issuepage=24) · DE  
+   S. 24, sąd w Białym Borze: 12 X 1922 upadłość spółki „Oestliche Holzvertriebsgesellschaft” z Seemühl. — Odczyt ze skanu · XII 2026
+
+137. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ARVYFDOM6MJ24OYMA3KP6KSAF2DSD64S?issuepage=34) · DE  
+   S. 34, sąd w Białym Borze: ostatni termin w sprawie upadłości spółki z Seemühl wyznaczono na 11 IV 1923. — Odczyt ze skanu · XII 2026
+
+138. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ARVYFDOM6MJ24OYMA3KP6KSAF2DSD64S?issuepage=33) · DE  
+   S. 33, rejestr spółdzielni sądu w Białym Borze, 17 II 1923: nauczyciela Michaelisa zastąpił Johann Sengpiel II. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
