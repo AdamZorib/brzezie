@@ -148,6 +148,10 @@ Komisja sejmowa zajrzała do list. Głosowano 4 listopada w Chojnicach. Czterec
 
 Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
+### Dłużnik w Ameryce
+
+W 1882 roku handlarz Abraham Jacoby z Brzezia pozwał Andreasa Wollschlägera o 23 marki. Dłużnik mieszkał wcześniej w Brzeziu, ale zdążył wyjechać do Ameryki. Sąd w Białym Borze wezwał go przez gazetę na październik. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOQCID7YIQPTFPEEIANO4HFAH4CCMMMD?issuepage=7) W tej samej sprawie złożono w sądzie 20 marek. Trzydzieści lat później te pieniądze wciąż leżały w urzędowej kasie i szukano kogoś, kto ma do nich prawo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DL7JTJPF44HUF5DPJD5WYQF6WECQOYCB?issuepage=17)
+
 ### Bramy dla księdza
 
 14 czerwca 1885 roku wieś witała nowego proboszcza. Nazywał się August Schultz. [69](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176) Postawiono kilka bram z napisami. Plebanię i kościół ozdobiono wieńcami. Rano dzieci ze szkoły śpiewały i mówiły wiersze. O dziesiątej ruszyła procesja, a [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) przyjechał z dokumentem. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
@@ -163,10 +167,6 @@ Trzy miesiące później nad wsią przeszła burza, „jakiej tu chyba jeszcze n
 Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134) Szkoła miała wtedy trzy posady nauczycieli. Jesienią na trzecią znów kogoś szukano. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900) Dwa lata później wszystkie były obsadzone. Joseph Frydrychowicz, Emil Völz i Martin Hohenhaus uczyli razem 265 dzieci. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
 W 1898 roku można już było przyjść na pocztę w Brzeziu i zadzwonić do Człuchowa, Białego Boru i ponad trzydziestu innych miejscowości. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. Gazeta zachęcała: ze wsi da się teraz porozmawiać z lekarzem albo z weterynarzem w mieście. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
-
-### Dłużnik w Ameryce
-
-W 1882 roku handlarz Abraham Jacoby z Brzezia pozwał Andreasa Wollschlägera o 23 marki. Dłużnik mieszkał wcześniej w Brzeziu, ale zdążył wyjechać do Ameryki. Sąd w Białym Borze wezwał go przez gazetę na październik. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOQCID7YIQPTFPEEIANO4HFAH4CCMMMD?issuepage=7) W tej samej sprawie złożono w sądzie 20 marek. Trzydzieści lat później te pieniądze wciąż leżały w urzędowej kasie i szukano kogoś, kto ma do nich prawo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DL7JTJPF44HUF5DPJD5WYQF6WECQOYCB?issuepage=17)
 
 ### Znowu Wollschlägerowie
 
