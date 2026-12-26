@@ -376,6 +376,10 @@ W 1972 roku we wsi było 121 gospodarstw. Prawie każde miało od czterech do 
 
 W styczniu 1972 roku gazeta pisała o spółkach wodnych. Dbały o rowy i dreny, czyli rury, które osuszają pola. Spółka w Brzeziu miała pod opieką 200 hektarów pól z drenami i 59 kilometrów rowów. Jej budżet wynosił 58 tysięcy złotych rocznie. „Skąd wziąć środki na pokrycie kosztów konserwacji tych urządzeń?”, pytał autor, inspektor z Koszalina. Uważał, że rolnicy najczęściej płacą za małe składki. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71431)
 
+### Kolarze
+
+W niedzielę 23 kwietnia 1972 roku trasa wyścigu kolarskiego prowadziła przez Brzezie. Start i meta były w Miastku. Seniorzy i juniorzy jechali 73 kilometry, przez [Koczałę](https://adamzorib.github.io/koczala/), Brzezie i [Biały Bór](https://adamzorib.github.io/bialy-bor/). [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71684) [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685) Razem z młodszymi, którzy mieli krótszą trasę, wystartowało ponad dziewięćdziesięciu zawodników. Najszybsi seniorzy potrzebowali trochę ponad dwóch godzin. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
+
 ### Spóźnione gazety
 
 W 1986 roku mieszkańcy poskarżyli się, że gazety przychodzą późno. Poczta sprawdziła i przyznała im rację. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452)
@@ -386,13 +390,25 @@ W 1986 roku mieszkańcy poskarżyli się, że gazety przychodzą późno. Pocz
 
 W maju 2002 roku gazeta zapytała wójta gminy Rzeczenica o marzenia. „Niech tryska ropa, zrobimy tu Kuwejt”, zażartował. Dodał, że w Brzeziu ropa jest, ale „za bardzo zasiarczona, aby opłacało się ją wydobywać”. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67381) Śladu wiercenia w innych źródłach nie znaleźliśmy.
 
+### Nowogródek w lesie
+
+W lipcu 2002 roku gazeta opisała osadę, do której skręcało się w Brzeziu na wyboistą drogę. Po kilku kilometrach stał między lasami dom ze stawem. Gospodarz, dawny bokser, nazwał to miejsce Nowogródek, bo z Nowogródka pochodzili jego rodzice. Na mapach tej nazwy nie było. Staw przy domu nazywał „nasza mała Świteź”. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) Według ogłoszenia biura nieruchomości dom jest z 1937 roku i leży trzy kilometry od wsi, ale ma adres w Brzeziu. [124](http://sobe-nieruchomosci.pl/domy,sprzedaz,184.html)
+
+Gospodarz hodował ptaki i naprawiał stare wozy, dorożki i sanie. Przyjmował gości na wakacje. Według gazety bywali tu sportowcy i aktorzy, między innymi Władysław Komar i Cezary Pazura. „Znajomi traktują mnie trochę jak człowieka z lasu”, mówił gospodarz. „Jest mi tu dobrze”. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+
 ### Drwale
 
 We wrześniu 2002 roku drwale stanęli do zawodów w Czarnem. Pierwsze, drugie i trzecie miejsce zajęli ludzie z Brzezia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) Następnej wiosny drużyna piłkarska Lider Brzezie wygrała z Gromem [Barkowo](https://adamzorib.github.io/barkowo/) 3:2 i była druga w tabeli. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
+W maju 2004 roku Lider prowadził już w swojej grupie klasy B. Miał pięć punktów przewagi. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Jak skończył sezon, nie ustaliliśmy.
+
 ### Klocki
 
 W karnawale 2003 roku rodzice przedszkolaków urządzili zabawę dla całej wsi. Zebrali 1132 złote i kupili wielkie klocki. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74541)
+
+### Slalom z ziemniakiem
+
+Latem 2005 roku dzieci z Brzezia miały festyn. Przygotował go ośrodek kultury z Rzeczenicy. Był slalom z ziemniakiem i picie lemoniady na czas. W dwa ognie chłopcy grali przeciw dziewczętom. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81948) Kto wygrał, gazeta nie podaje.
 
 ### Reporter wysiada z autobusu
 
@@ -528,15 +544,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 I 1972** — Gazeta pisze o rowach i małym budżecie spółki wodnej. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71431)
 
+**23 IV 1972** — Wyścig kolarski na trasie przez Brzezie. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71684) [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
+
 **XI 1986** — Poczta przyznaje, że gazety się spóźniały. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452)
 
 **II 1989** — W Brzeziu działa jedyna filia gminnej biblioteki. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
 **2 V 2002** — Wójt żartuje o ropie i Kuwejcie. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67381)
 
+**VII 2002** — Gazeta opisuje osadę Nowogródek. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+
 **IX 2002** — Trzej drwale z Brzezia na podium. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
 **III 2003** — Przedszkole kupuje wielkie klocki. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74541)
+
+**V 2004** — Lider Brzezie na czele grupy klasy B. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
+**lato 2005** — Festyn dla dzieci. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81948)
 
 **1 V 2009** — Fotoradar robi 110 zdjęć w trzy godziny. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82353)
 
@@ -1061,6 +1085,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Harburger Tageblatt, 4 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8) · DE  
    S. 8: „Eine seltsame Wette”, zakład o 36 par kiełbasek — Odczyt ze skanu · XII 2026
+
+121. [Głos Koszaliński / Głos Słupski, nr 114 z 23 IV 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71684) · PL  
+   S. 6: zapowiedź niedzielnego wyścigu w Miastku, trasa przez Koczałę, Brzezie i Biały Bór. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Głos Koszaliński / Głos Słupski, nr 115 z 24 IV 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685) · PL  
+   S. 7: wyniki wyścigu w Miastku, 73 km, ponad 90 zawodników na starcie. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) · PL  
+   S. 14, „Nowogródek. Oaza ciszy i spokoju”: osada kilka kilometrów za Brzeziem. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Sobe Nieruchomości, ogłoszenie: Agroturystyka „Nowogródek”](http://sobe-nieruchomosci.pl/domy,sprzedaz,184.html) · PL  
+   Miejscowość Brzezie, gmina Rzeczenica; dom w lesie, 3 km od wsi, zbudowany w 1937 roku. — Sprawdzono ze źródłem · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+   S. 12: Lider Brzezie na czele pierwszej grupy klasy B, pięć punktów przewagi. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81948) · PL  
+   S. 9, „Na wesoło”: festyn wakacyjny dla dzieci w Brzeziu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
