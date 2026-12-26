@@ -90,6 +90,16 @@ W 1833 roku Brzezie i Pieniężnica trafiły do podręcznika jako przykład w
 
 August Seeger był synem nauczyciela z Brzezia. Do gimnazjum w Chojnicach chodził dziesięć lat. Zdał maturę w 1837 roku, kiedy miał już dwadzieścia pięć lat, i poszedł uczyć się na księdza do Pelplina. Został proboszczem. W 1866 roku już nie żył. [65](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n46) [66](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n31)
 
+### Pieniądze za przeprowadzkę na pola
+
+Dawniej gospodarze mieli część ziemi wspólną. Kiedy ją dzielono, niektórzy przenosili się z domami na swoje pola. Takie zagrody za wsią nazywano wybudowaniami. Urząd w Kwidzynie do tego zachęcał. Tłumaczył, że na wspólnej ziemi nie da się dobrze gospodarować. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
+
+W lutym 1846 roku ogłosił listę wsi, w których rok wcześniej gospodarze dostali za to pieniądze. Brzezie stoi na niej pierwsze. Inni mieli brać z nich przykład. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) Ilu ich było i ile dostali, nie wiemy. Na liście jest najpewniej także [Brzeźno](https://adamzorib.github.io/brzezno/#wybudowania1845).
+
+![„In den Dörfern Eickfier und Steinforth”](assets/u_wybud1846.webp)
+
+Po polsku: we wsiach Brzezie i Trzyniec. Początek ogłoszenia o pieniądzach za przeprowadzkę na pola. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
+
 ### Konie Johanna Siega
 
 26 sierpnia 1848 roku handlarz desek Johann Sieg wracał ze Szczecinka do Brzezia. Koło Dyminka zniknęły mu dwa konie razem z wozem. Złodzieje zabrali też dwie nowe czapki kupione w Szczecinku. Podejrzewano dwóch braci, którzy uciekli. [15](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=857)
@@ -387,6 +397,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1823** — Szkoła w Brzeziu zamawia kronikę wydaną w Królewcu. [78](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1833** — Wieś w podręczniku o złej ziemi. [14](https://www.digitale-sammlungen.de/de/view/bsb10229380?page=243)
+
+**24 II 1846** — Urząd ogłasza, kto dostał pieniądze za przeprowadzkę na pola. Brzezie jest na liście. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
 
 **26 VIII 1848** — Johann Sieg traci konie i wóz. [15](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=857)
 
@@ -900,6 +912,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 23: Eickfier, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+96. [Amtsblatt der Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) · DE  
+   Ogłoszenie z 24 lutego 1846: wsie, w których gospodarze dostali wsparcie na przeniesienie się na wybudowania. Pierwszy na liście jest „Eickfier”, urząd Biały Bór — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
