@@ -150,9 +150,19 @@ Trzy miesiące później nad wsią przeszła burza, „jakiej tu chyba jeszcze n
 
 Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134) Szkoła miała wtedy trzy posady nauczycieli. Jesienią na trzecią znów kogoś szukano. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900) Dwa lata później wszystkie były obsadzone. Joseph Frydrychowicz, Emil Völz i Martin Hohenhaus uczyli razem 265 dzieci. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
 
+W 1898 roku można już było przyjść na pocztę w Brzeziu i zadzwonić do Człuchowa, Białego Boru i ponad trzydziestu innych miejscowości. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. Gazeta zachęcała: ze wsi da się teraz porozmawiać z lekarzem albo z weterynarzem w mieście. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Znowu Wollschlägerowie
 
 W maju 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy na 50 marek albo dziesięć dni aresztu, najpewniej za to, że wyjechali z kraju bez pozwolenia. Trzej byli z Brzezia: ułan Johann Franz Wollschläger, kołodziej Anton Wollschläger i robotnik Hermann Franz Röske. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
+
+### Kupiec szuka gospody
+
+W lutym 1894 roku w gazecie z Grudziądza ukazało się ogłoszenie matrymonialne. Kupiec, katolik, miał 3000 marek majątku. Chciał się wżenić w dobrze prosperującą gospodę. Mógł też taką gospodę po prostu wydzierżawić. Nazwiska nie podał. Listy miały czekać na poczcie w Brzeziu pod znakiem „B. K. 100”. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3) W ogłoszeniu stoi „Eickfier” w Prusach Zachodnich, bez powiatu, więc to najpewniej Brzezie. Czy ktoś odpisał, nie wiemy.
+
+![„Heirathsgesuche”](assets/u_swat1894.webp)
+
+Po polsku: ogłoszenia matrymonialne. Listy do kupca miały czekać na poczcie w Eickfier, najpewniej w Brzeziu. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3)
 
 ### Lata w Bawarii
 
@@ -163,6 +173,8 @@ Został tu do śmierci. W 1894 roku chorował na serce przez siedem miesięcy.
 ![Nekrolog proboszcza](assets/schultz1894.webp)
 
 Nekrolog proboszcza Augusta Schultza w gazecie z Rosenheim, 19 sierpnia 1894 roku. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
+
+W lutym 1894 roku, kiedy proboszcz najpewniej już chorował, przeniesiono do Brzezia wikarego Laffonta ze Świecia. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n4) Po śmierci Schultza to on zarządzał parafią. Zimą dostał nowe miejsce, w Chełmży. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_021_257251/page/n4) Na początku 1895 roku parafię w Brzeziu objął Girschewski, do tej pory wikary w Lęborku. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_034_257264/page/n4)
 
 ### Ogier na kredyt
 
@@ -176,6 +188,12 @@ Joseph Frydrychowicz uczył w Brzeziu co najmniej od 1887 roku. [60](https://a
 
 W 1895 roku Brzezie miało 1204 mieszkańców i 158 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Na północy należał do niego Quaks, jedenaście domów rozrzuconych przy bagnie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) W młynie Seemühl gospodarzył Otto Wenzel. W 1894 roku szukał przez gazetę „dzielnego i uczciwego” młynarczyka. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_177_247429) 14 czerwca 1897 roku spłonęły tam stodoła i obora. Były ubezpieczone. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n4)
 
+### Pieniądze na harmonium
+
+W 1895 roku na 1204 mieszkańców Brzezia było 186 ewangelików. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Kościół we wsi był katolicki. W listopadzie gazeta podała, że ewangelicy z Eickfier dostali 30 albo 40 marek na harmonium, instrument podobny do małych organów. Pieniądze przysłał z Gdańska kobiecy związek, który wspierał ubogie gminy ewangelickie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_268_257592/page/n1) Gazeta nie podała powiatu, ale to najpewniej nasza wieś. Gdzie stanął instrument, nie wiemy.
+
+We wrześniu 1898 roku podobny związek z powiatu człuchowskiego zebrał się w [Przechlewie](https://adamzorib.github.io/przechlewo/). Swoje dary przeznaczył dla trzech gmin. Jedną z nich było Brzezie. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+
 ### Dawni żołnierze
 
 W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker namawiał ich, żeby założyli związek. Gazeta napisała, że „wreszcie” się udało. Zapisało się trzydziestu sześciu. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) W czerwcu 1900 roku byli na zjeździe takich związków w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250)
@@ -183,6 +201,12 @@ W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker
 ### Gość na cudzym kazaniu
 
 W niedzielę 24 października 1897 roku wieczorem gospodarz Anton Blank z Brzezia poszedł w [Białym Borze](https://adamzorib.github.io/bialy-bor/) do kościoła ewangelickiego. Był katolikiem i trochę wypił. Pastor mówił w kazaniu o katolickim proboszczu, który został ewangelikiem. Blank wstał z ławki i zaczął krzyczeć. Kościelny go wyprowadził. Blank wrócił i bił laską na oślep, a ludzi wyzywał. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) Czy go ukarano, nie wiemy.
+
+### Dwa listy o żandarmie
+
+Joseph Frydrychowicz, ten od drzew owocowych, był już głównym nauczycielem, czyli kierował szkołą. W dwóch listach ciężko obraził miejscowego żandarma. W styczniu 1900 roku gazeta podała wyrok sądu w Chojnicach: 50 marek grzywny albo dziesięć dni więzienia. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
+
+Za drzewa dostał kiedyś 40 marek, więc grzywna była wyższa od nagrody. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_300_247901/page/n4/mode/1up) Do kogo pisał i o co poszło, gazeta nie podała.
 
 ### Pierwsze miejsce
 
@@ -195,6 +219,20 @@ Brzezie, czyli Eickfier, na czele listy dużych wsi z katolikami mówiącymi po
 ### Droga do Pieniężnicy
 
 Na początku czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do Brzezia. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
+
+### Nie ten Eickfier
+
+W październiku 1912 roku gazeta z Torunia musiała się poprawić. Pisała o nauczycielu Fritzu Salzmannie, który nagle zmarł. Teraz wyjaśniła, że nie uczył w Brzeziu. Uczył w Eichfier w powiecie wałeckim. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_247_166745/page/n5) Niemieckie nazwy obu wsi różniły się jedną literą: Eickfier i Eichfier. Trzydzieści pięć lat później pomyłka mogła pójść w drugą stronę.
+
+![„Nicht in Eickfier, sondern in Eichfier”](assets/u_pomylka1912.webp)
+
+Po polsku: nie w Eickfier, lecz w Eichfier. Gazeta prostuje pomyłkę. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_247_166745/page/n5)
+
+### Wał bez osłony
+
+W marcu 1914 roku gazeta napisała o wypadku w zagrodzie gospodarza Wollschlägera. Młócono tam zboże. Pani Kruschniak, żona robotnika, podeszła za blisko do obracającego się wału. Nic go nie osłaniało. Wał porwał ją i zabił na miejscu. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5)
+
+Jej siostra, pani Bielitzki, chciała ją wyciągnąć. Maszyna chwyciła i ją. Uratowało ją to, że podarło się ubranie. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5) Gazeta pisze tylko „Eickfier”, bez powiatu. Nazwisko gospodarza wskazuje, że to najpewniej Brzezie.
 
 ### Listy strat
 
@@ -362,15 +400,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 IX 1885** — Wielka burza. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
 
+**II 1894** — Kupiec chce się wżenić w gospodę. Listy na pocztę w Eickfier, najpewniej w Brzeziu. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3)
+
 **16 VIII 1894** — Umiera proboszcz August Schultz. [67](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
 
+**pocz. 1895** — Nowym proboszczem jest Girschewski z Lęborka. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_034_257264/page/n4)
+
 **1895** — 1204 mieszkańców, najwięcej w spisach. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+**XI 1895** — Ewangelicy z Eickfier, najpewniej z Brzezia, dostają pieniądze na harmonium. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_268_257592/page/n1)
 
 **24 X 1897** — Gospodarz Blank przerywa kazanie w Białym Borze. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
 
 **XII 1897** — Powstaje związek byłych żołnierzy. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
 
+**I 1900** — Grzywna dla nauczyciela za listy o żandarmie. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
+
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+**X 1912** — Gazeta prostuje, że pomyliła Eickfier z Eichfier. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_247_166745/page/n5)
+
+**III 1914** — Śmiertelny wypadek przy młóceniu u Wollschlägera, najpewniej w Brzeziu. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 38 nazwiskach słowo „nie żyje”. [83](https://doi.org/10.5281/zenodo.18330751)
 
@@ -804,6 +854,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 214 wpisów z miejscem Eickfier, Kreis Schlochau, 140 różnych nazwisk z imieniem, 38 ze słowem „tot”. Także z przekręconą nazwą, na przykład Eckfier. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+84. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+85. [„Der Gesellige”, Grudziądz, nr 37, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3) · DE  
+   Ogłoszenia matrymonialne z 14 lutego: katolicki kupiec, listy na pocztę Eickfier Westpr. — Odczyt ze skanu · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 37, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n4) · DE  
+   Zmiany wśród księży: wikary Laffont ze Świecia do Eickfier — Odczyt ze skanu · XII 2026
+
+87. [„Der Gesellige”, Grudziądz, nr 21, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_021_257251/page/n4) · DE  
+   Zmiany wśród księży: Laffont, zarządca parafii w Eickfier, zostaje wikarym w Chełmży — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, Grudziądz, nr 34, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_034_257264/page/n4) · DE  
+   Wikary Girschewski z Lęborka dostaje parafię w Eickfier w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 268, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_268_257592/page/n1) · DE  
+   Wiadomość z Gdańska z 13 listopada: zebranie kobiecego związku Gustawa Adolfa — Odczyt ze skanu · XII 2026
+
+90. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 21 września: zjazd związku Gustawa Adolfa w Przechlewie — Odczyt ze skanu · XII 2026
+
+91. [„Der Gesellige”, Grudziądz, nr 8, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1) · DE  
+   Wiadomość z Chojnic z 9 stycznia: wyrok na nauczyciela Frydrychowicza — Odczyt ze skanu · XII 2026
+
+92. [„Die Presse”, Toruń, nr 247, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_247_166745/page/n5) · DE  
+   Sprostowanie ze Świecia z 18 października: nauczyciel Salzmann uczył w Eichfier, nie w Eickfier — Odczyt ze skanu · XII 2026
+
+93. [„Die Presse”, Toruń, nr 67, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5) · DE  
+   Wiadomość ze Złotowa z 17 marca: wypadek przy młóceniu w Eickfier — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
