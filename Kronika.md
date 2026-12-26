@@ -354,9 +354,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1895** — 1204 mieszkańców, najwięcej w spisach. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-**XII 1897** — Powstaje związek byłych żołnierzy. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
-
 **24 X 1897** — Gospodarz Blank przerywa kazanie w Białym Borze. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
+
+**XII 1897** — Powstaje związek byłych żołnierzy. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
 
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
