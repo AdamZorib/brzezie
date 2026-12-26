@@ -196,6 +196,14 @@ Brzezie, czyli Eickfier, na czele listy dużych wsi z katolikami mówiącymi po
 
 Na początku czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do Brzezia. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 214 wpisów z miejscem Eickfier w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Eckfier. To 140 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 38 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [83](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Hermann Mutz, Joh. Seuppiel. Z 1915 roku: Albert Landmesser, Aug. Wollschläger, Friedrich Kasicke, Daniel Behlau, Aug. Wollenschläger, Leo Wollschläger, Michael Wollschläger, Markus Nitz, Franz Anton Arndt, Franz Gehrke, Albert Lietz, Johann Wehner, Franz Stolpmann, Albert Flatau. Z 1916 roku: Paul Sieg, Franz Wehner. Z 1917 roku: Hermann Wollschläger, Johann Wollschläger, Franz Klemp, Albert Hackert, Paul Kitzmann, Franz Wolschläger, Johann Proch, Marcus Wehner, Anton Wollschläger, Bernhard Majewski. Z 1918 roku: Daniel Wollschläger, Paul Wollschläger, Franz Wollschläger, Paul Lüdtke, Johann Blank, Johannes Sengpiel, Martin Wollschlaeger, Michael Wollschlager, Michael Roggenbrück, Anton Sengpiel. Przy nazwiskach Michael Wollschläger, Johann Wehner, Franz Wollschläger, Johann Wollschläger i Johann Blank późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [83](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Trzynaście razy powtarza się wśród nich Wollschläger, z różną pisownią. Kto był czyim krewnym, listy nie mówią. [83](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Poniedziałek w południe
 
 ### Ogień
@@ -363,6 +371,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1897** — Powstaje związek byłych żołnierzy. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
 
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+**1914–1919** — Listy strat z wojny. Przy 38 nazwiskach słowo „nie żyje”. [83](https://doi.org/10.5281/zenodo.18330751)
 
 **29 V 1922** — Pożar pięciu zagród. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333831)
 
@@ -601,7 +611,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Korespondencja „Von der westpreußisch-pommerschen Grenze”: rabunkowe zabójstwo na drodze między Eickfier a Penkuhl (obraz n2). — Odczyt ze skanu · XII 2026
 
 19. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
-   S. 128–129 (obrazy n209–n210), nr 61: 10 832,94 morgi, 307 budynków, 132 domy, 1173 mieszkańców. — Odczyt ze skanu · XII 2026
+   S. 128–129 (obrazy n209–n210), nr 61: 10 832,94 morgi, 307 budynków, 132 domy, 1173 mieszkańców. — Odczyt ze skanu · XII 2026
 
 20. [Danziger Zeitung, 21 V 1873](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81646029) · DE  
    Agencja pocztowa w Eickfier od 1 VI 1873. — Tekst rozpoznany maszynowo · XII 2026
@@ -791,6 +801,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [„Die Presse”, Toruń, nr 133, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) · DE  
    Pieniądze na drogi w Prusach Zachodnich, czerwiec 1912 — Odczyt ze skanu · XII 2026
+
+83. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 214 wpisów z miejscem Eickfier, Kreis Schlochau, 140 różnych nazwisk z imieniem, 38 ze słowem „tot”. Także z przekręconą nazwą, na przykład Eckfier. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
