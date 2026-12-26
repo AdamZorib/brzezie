@@ -270,7 +270,7 @@ Zdjęcie z albumu „Ostmark”. Trzy lata wcześniej kościół powiększono. 
 
 ### Szkoła
 
-W 1927 roku do szkoły chodziło 143 dzieci, w tym sześcioro ewangelików. Uczyło je czterech nauczycieli. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1887 roku szkoła w Brzeziu była katolicka. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) W wykazie z listopada 1900 roku przy wsi są już oba wyznania, katolickie i ewangelickie. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku do szkoły chodziło 143 dzieci, w tym sześcioro ewangelików. Uczyło je czterech nauczycieli. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ![Stu czterdziestu trzech uczniów](assets/szkola1927.webp)
 
@@ -897,6 +897,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Die Presse”, Toruń, nr 174, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272/page/n5) · DE  
    Wiadomość z Pelplina z 21 lipca: nowy proboszcz dla Brzezia — Odczyt ze skanu · XII 2026
+
+95. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 23: Eickfier, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
