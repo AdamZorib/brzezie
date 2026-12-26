@@ -434,7 +434,7 @@ Przebudowano też cztery kilometry starej szosy po obu stronach obwodnicy, aż d
 
 ### Dziś
 
-W 2021 roku Brzezie miało 418 mieszkańców, a pod koniec 2025 roku 435. [2](https://www.polskawliczbach.pl/wies_Brzezie_rzeczenica_pomorskie) [60](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) Od 1954 roku kościół jest zabytkiem. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) W 2025 roku z budżetu gminy zapłacono za remont dachu i pierwszy etap konserwacji stropu, razem prawie 418 tysięcy złotych. [107](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=45) Kościół stoi przy samej drodze przez wieś. To ten sam budynek, który w 1885 roku ozdobiono wieńcami na powitanie księdza Schultza, tylko większy. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+W 2021 roku Brzezie miało 418 mieszkańców, a pod koniec 2025 roku 435. [2](https://www.polskawliczbach.pl/wies_Brzezie_rzeczenica_pomorskie) [60](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) Od 1954 roku kościół jest zabytkiem. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html) W 2009 roku trafił na listę jedenastu kościołów powiatu, które miano odnowić głównie za unijne pieniądze. Plan obejmował między innymi dolne belki ścian, wieżę, ambonę, chrzcielnicę i ołtarz. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Broszura województwa z 2014 roku wymienia Brzezie wśród miejscowości, w których kościoły odnowiono. [128](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) W 2025 roku z budżetu gminy zapłacono za remont dachu i pierwszy etap konserwacji stropu, razem prawie 418 tysięcy złotych. [107](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=45) Kościół stoi przy samej drodze przez wieś. To ten sam budynek, który w 1885 roku ozdobiono wieńcami na powitanie księdza Schultza, tylko większy. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
 
 ## Kalendarium
 
@@ -1103,6 +1103,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81948) · PL  
    S. 9, „Na wesoło”: festyn wakacyjny dla dzieci w Brzeziu. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) · PL  
+   S. 6: plan remontu jedenastu kościołów powiatu. Brzezie: podwaliny, tynki, wieża, ambona, chrzcielnica i ołtarz. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [„Skarby Pomorza”, broszura samorządu województwa pomorskiego z 2014 roku](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) · PL  
+   S. 18: Brzezie na liście miejscowości, w których odnowiono kościoły. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
