@@ -192,6 +192,10 @@ W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównan
 
 Brzezie, czyli Eickfier, na czele listy dużych wsi z katolikami mówiącymi po niemiecku. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
+### Droga do Pieniężnicy
+
+Na początku czerwca 1912 roku władze prowincji obiecały 4500 marek na poprawę drogi z Pieniężnicy do Brzezia. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1)
+
 ## 1918–1945 · Poniedziałek w południe
 
 ### Ogień
@@ -784,6 +788,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Der Gesellige”, Grudziądz, nr 139, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n4) · DE  
    Wiadomość z Białego Boru z 15 czerwca: pożar w Seemühl — Odczyt ze skanu · XII 2026
+
+82. [„Die Presse”, Toruń, nr 133, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618/page/n1) · DE  
+   Pieniądze na drogi w Prusach Zachodnich, czerwiec 1912 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
