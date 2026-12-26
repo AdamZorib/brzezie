@@ -164,6 +164,10 @@ Jedenaście dni po powitaniu księdza, 25 czerwca 1885 roku, wieś połączono 
 
 W 1898 roku można już było przyjść na pocztę w Brzeziu i zadzwonić do Człuchowa, Białego Boru i ponad trzydziestu innych miejscowości. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. Gazeta zachęcała: ze wsi da się teraz porozmawiać z lekarzem albo z weterynarzem w mieście. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Dłużnik w Ameryce
+
+W 1882 roku handlarz Abraham Jacoby z Brzezia pozwał Andreasa Wollschlägera o 23 marki. Dłużnik mieszkał wcześniej w Brzeziu, ale zdążył wyjechać do Ameryki. Sąd w Białym Borze wezwał go przez gazetę na październik. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOQCID7YIQPTFPEEIANO4HFAH4CCMMMD?issuepage=7) W tej samej sprawie złożono w sądzie 20 marek. Trzydzieści lat później te pieniądze wciąż leżały w urzędowej kasie i szukano kogoś, kto ma do nich prawo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DL7JTJPF44HUF5DPJD5WYQF6WECQOYCB?issuepage=17)
+
 ### Znowu Wollschlägerowie
 
 W maju 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy na 50 marek albo dziesięć dni aresztu, najpewniej za to, że wyjechali z kraju bez pozwolenia. Trzej byli z Brzezia: ułan Johann Franz Wollschläger, kołodziej Anton Wollschläger i robotnik Hermann Franz Röske. [23](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) Minęło prawie trzysta lat od dnia, kiedy Marcus Wulschleger kupił tu sołectwo.
@@ -188,6 +192,10 @@ Nekrolog proboszcza Augusta Schultza w gazecie z Rosenheim, 19 sierpnia 1894 
 
 W lutym 1894 roku, kiedy proboszcz najpewniej już chorował, przeniesiono do Brzezia wikarego Laffonta ze Świecia. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n4) Po śmierci Schultza to on zarządzał parafią. Zimą dostał nowe miejsce, w Chełmży. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_021_257251/page/n4) Na początku 1895 roku parafię w Brzeziu objął Girschewski, do tej pory wikary w Lęborku. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_034_257264/page/n4)
 
+### Długi sen
+
+W lutym 1894 roku gazety pisały o dwudziestolatku urodzonym w Brzeziu. W szpitalu w Pile zapadł w głęboki sen, drugi raz w ciągu kilku tygodni. Dwa lata wcześniej w Gdańsku leżał tak sześć dni, aż obudzili go lekarze. Zaciskał przy tym usta tak mocno, że trudno było go nakarmić. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N7QDIPGNOGZA2LJMDGDAF5QTTHCQZN5H?issuepage=5) Podobno nieraz przegryzł cynową łyżkę. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GAUOYKRS6PIZCASBK7ULQCYK77M5KQJW?issuepage=5) Lekarz tłumaczył to osłabieniem nerwów. Tym razem obudził się sam i wyszedł ze szpitala zdrowy. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N7QDIPGNOGZA2LJMDGDAF5QTTHCQZN5H?issuepage=5)
+
 ### Ogier na kredyt
 
 Latem 1894 roku gospodarze z okręgów Brzezie i [Koczała](https://adamzorib.github.io/koczala/) założyli związek hodowli koni. Namówił ich do tego naczelnik okręgu Trabandt. Zgłosili tyle klaczy, że minister pożyczył im bez odsetek 1820 marek na wspólnego ogiera. Miał stać w miejscowości Hammer, najpewniej w tej samej, w której był młyn. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
@@ -206,6 +214,14 @@ W 1895 roku na 1204 mieszkańców Brzezia było 186 ewangelików. [28](https:/
 
 We wrześniu 1898 roku podobny związek z powiatu człuchowskiego zebrał się w [Przechlewie](https://adamzorib.github.io/przechlewo/). Swoje dary przeznaczył dla trzech gmin. Jedną z nich było Brzezie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
+### Szpiedzy z mapą
+
+Wiosną 1897 roku na polach Brzezia pracowali dwaj geometrzy. Stali z mapą przy punkcie pomiarowym i oglądali okolicę. Nadjechało dwóch konnych żandarmów i wzięło ich za szpiegów. Tłumaczenia nic nie dały. Geometrzy musieli iść z nimi do naczelnika okręgu. Ten szybko zrozumiał pomyłkę i ich puścił. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HUQS24HBWRY5PA6LXYUVOLXLZP2I4LG?issuepage=2)
+
+![Podejrzani geometrzy](assets/u_szpiedzy1897.webp)
+
+Wiadomość z gazety. „Feldmark von Eickfier” to pola Brzezia. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HUQS24HBWRY5PA6LXYUVOLXLZP2I4LG?issuepage=2)
+
 ### Dawni żołnierze
 
 W 1897 roku we wsi mieszkało około 66 byłych żołnierzy. Nauczyciel Hacker namawiał ich, żeby założyli związek. Gazeta napisała, że „wreszcie” się udało. Zapisało się trzydziestu sześciu. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up) W czerwcu 1900 roku byli na zjeździe takich związków w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250)
@@ -219,6 +235,16 @@ W niedzielę 24 października 1897 roku wieczorem gospodarz Anton Blank z Brz
 Joseph Frydrychowicz, ten od drzew owocowych, był już głównym nauczycielem, czyli kierował szkołą. W dwóch listach ciężko obraził miejscowego żandarma. W styczniu 1900 roku gazeta podała wyrok sądu w Chojnicach: 50 marek grzywny albo dziesięć dni więzienia. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
 
 Za drzewa dostał kiedyś 40 marek, więc grzywna była wyższa od nagrody. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_300_247901/page/n4/mode/1up) Do kogo pisał i o co poszło, gazeta nie podała.
+
+### Komórka bez okien
+
+Wiosną 1900 roku na Żydów w okolicy spadła fala napaści. W Chojnicach zabito ucznia Ernsta Wintera i antysemici kłamali, że zrobili to Żydzi. W Brzeziu szynk prowadziła żydowska wdowa z córkami. Ludzie obrzucali jej dom kamieniami. Kobiety przez kilka nocy nie wychodziły z ukrytej komórki bez okien. W [Białym Borze](https://adamzorib.github.io/bialy-bor/) tak zniszczono wtedy synagogę, że nie można się w niej było modlić. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPAOSZ2HWDVU7UE325AZQ5YADAR7LRMW?issuepage=2)
+
+Gazeta antysemitów napisała, że winne jest „wyzywające zachowanie” Żydów. To też było kłamstwo. Opisał to i wyśmiał dziennik z Berlina. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPAOSZ2HWDVU7UE325AZQ5YADAR7LRMW?issuepage=2) Nazwiska wdowy nie podał. Czy kogoś ukarano, nie wiemy.
+
+### Dziesięcioro i dwieście
+
+Pod koniec 1909 roku katolicka gazeta z Gdańska porównała dwie sąsiednie miejscowości. W Białym Borze było dziewięcioro katolickich dzieci i nikt nie chciał zapłacić za ich lekcje religii. W Brzeziu było odwrotnie. Najwyżej dziesięcioro ewangelickich dzieci miało własnego nauczyciela, a na ponad dwieście katolickich przypadało dwóch. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3FA6HTZPSPWYLJFEYOKEBAVRADRMBBA?issuepage=9) Znamy tylko głos strony katolickiej, która się skarżyła.
 
 ### Pierwsze miejsce
 
@@ -264,6 +290,10 @@ Trzynaście razy powtarza się wśród nich Wollschläger, z różną pisownią
 
 ## 1918–1945 · Poniedziałek w południe
 
+### Kasa na trzy lata
+
+6 marca 1921 roku powstała w Brzeziu kasa oszczędności i pożyczek. Miała też wspólnie kupować rzeczy potrzebne w gospodarstwach i sprzedawać plony. W zarządzie byli nauczyciel Gustav Michaelis oraz gospodarze Franz Roggenbuck i Andreas Schülke. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34) Pod koniec 1922 roku Schülkego zastąpił żandarm Friedrich Hundertmark. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YUUPVMEJ74PX5EMKVG5WIZM2FDOATHXW?issuepage=33) Potem przyszła wielka inflacja. W sierpniu 1924 roku członkowie rozwiązali kasę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRMHWDXG6P4LFBOERNZT7PID36SA4OSH?issuepage=16) Pół roku później skreślono ją z rejestru. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OG5V5QDDQSR32BAAWG2XBVYQBHRUZVZF?issuepage=33) Powodu rejestr nie podaje.
+
 ### Ogień
 
 W poniedziałek 29 maja 1922 roku, w południe, w Brzeziu zaczęło się palić. Ogień szedł szybko. Pięć zagród spłonęło do końca, szósta częściowo. Ubezpieczenie pokryło tylko małą część strat. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333831) Domy stały jeden przy drugim, w dwóch rzędach, więc ogień miał pewnie blisko. [58](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
@@ -293,6 +323,14 @@ Szkoła w Eickfier w urzędowym spisie. [34](https://archive.org/details/dlibr
 Franz Sengpiel urodził się w Brzeziu w 1879 roku. Skończył szkołę dla nauczycieli w Kościerzynie i kurs rysunku w Berlinie. Potem sam kształcił przyszłych nauczycieli w Elblągu. [76](https://www.digitale-sammlungen.de/de/view/bsb00054662?page=391)
 
 Josef Klemp urodził się tu 22 października 1913 roku, w rodzinie rolnika. Matka była z domu Wollschläger. We wrześniu 1941 roku został w Berlinie doktorem medycyny. [77](https://archive.org/details/IA40153504_0178/page/n29/mode/1up) Nazwisko matki nosił też człowiek, który trzysta pięćdziesiąt lat wcześniej zakładał wieś. Czy to ta sama rodzina, nie wiemy.
+
+### Trzydzieści sześć par
+
+W czerwcu 1930 roku gazeta spod Hamburga opisała zakład z Brzezia. Ceglarz Plinski założył się, że w kwadrans zje 36 par kiełbasek. Zjadł je w jedenaście minut. O co się założył, gazeta nie podała. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8) Nie podała też powiatu. W tej samej prowincji leżał Eichfier koło Wałcza, ale nazwa jest napisana tak, jak pisano Brzezie, więc to najpewniej nasza wieś.
+
+![Dziwny zakład](assets/u_kielbaski1930.webp)
+
+Wiadomość w gazecie spod Hamburga, czerwiec 1930 roku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8)
 
 ### Krzywa Strona
 
@@ -426,6 +464,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 XI 1873** — Czterech elektorów nie popiera landrata. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
+**VIII 1882** — Sąd wzywa dłużnika, który wyjechał do Ameryki. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOQCID7YIQPTFPEEIANO4HFAH4CCMMMD?issuepage=7)
+
 **14 VI 1885** — Powitanie księdza Schultza. [25](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr135_121098)
 
 **25 VI 1885** — Telefon łączy wieś z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134)
@@ -433,6 +473,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 IX 1885** — Wielka burza. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr215_121900)
 
 **II 1894** — Kupiec chce się wżenić w gospodę. Listy na pocztę w Eickfier, najpewniej w Brzeziu. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_037_246690/page/n3)
+
+**II 1894** — Dwudziestolatek z Brzezia budzi się zdrowy po długim śnie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N7QDIPGNOGZA2LJMDGDAF5QTTHCQZN5H?issuepage=5)
 
 **16 VIII 1894** — Umiera proboszcz August Schultz. [69](https://www.digitale-sammlungen.de/de/view/bsb11458334?page=176)
 
@@ -442,11 +484,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1895** — Ewangelicy z Eickfier, najpewniej z Brzezia, dostają pieniądze na harmonium. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_268_257592/page/n1)
 
+**IV 1897** — Żandarmi biorą geometrów za szpiegów. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HUQS24HBWRY5PA6LXYUVOLXLZP2I4LG?issuepage=2)
+
 **24 X 1897** — Gospodarz Blank przerywa kazanie w Białym Borze. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
 
 **XII 1897** — Powstaje związek byłych żołnierzy. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n4/mode/1up)
 
 **I 1900** — Grzywna dla nauczyciela za listy o żandarmie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_008_260107/page/n1)
+
+**wiosna 1900** — Kamienie lecą w dom żydowskiej wdowy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPAOSZ2HWDVU7UE325AZQ5YADAR7LRMW?issuepage=2)
+
+**XII 1909** — Katolicka gazeta skarży się na nierówne szkoły. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3FA6HTZPSPWYLJFEYOKEBAVRADRMBBA?issuepage=9)
 
 **1 XII 1910** — Spis: najwięcej katolików mówiących po niemiecku wśród dużych wsi prowincji. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
@@ -458,9 +506,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 38 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
+**6 III 1921** — Powstaje kasa oszczędności i pożyczek. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34)
+
 **29 V 1922** — Pożar pięciu zagród. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74333831)
 
 **27 IV 1924** — Poświęcenie powiększonego kościoła. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezie.html)
+
+**VI 1930** — Gazeta pisze o człowieku, najpewniej z Brzezia, który zjadł 36 par kiełbasek. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8)
 
 **25 II 1945** — Walki o wieś. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
 
@@ -973,6 +1025,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [„Die Presse”, Toruń, nr 127, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_127_165240/page/n6) · DE  
    Lista odznaczonych: Albert Patzwahl z Brzezia — Odczyt ze skanu · XII 2026
+
+109. [Deutscher Reichsanzeiger, 12 VIII 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOQCID7YIQPTFPEEIANO4HFAH4CCMMMD?issuepage=7) · DE  
+   S. 7: pozew handlarza Jacoby’ego z Brzezia o 23 marki — Odczyt ze skanu · XII 2026
+
+110. [Deutscher Reichsanzeiger, 11 XII 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DL7JTJPF44HUF5DPJD5WYQF6WECQOYCB?issuepage=17) · DE  
+   S. 17: lista starych depozytów z Kwidzyna, pozycja 44 — Odczyt ze skanu · XII 2026
+
+111. [Berliner Neueste Nachrichten, 22 II 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N7QDIPGNOGZA2LJMDGDAF5QTTHCQZN5H?issuepage=5) · DE  
+   S. 5: wiadomość z Piły z 19 lutego o śpiącym chorym — Odczyt ze skanu · XII 2026
+
+112. [Hamburger Echo, 20 II 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GAUOYKRS6PIZCASBK7ULQCYK77M5KQJW?issuepage=5) · DE  
+   S. 5: ta sama wiadomość, ze szczegółem o łyżce — Odczyt ze skanu · XII 2026
+
+113. [Berliner Morgen-Zeitung, 2 V 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HUQS24HBWRY5PA6LXYUVOLXLZP2I4LG?issuepage=2) · DE  
+   S. 2: dwaj geometrzy zatrzymani koło Brzezia, za gazetą z Koszalina — Odczyt ze skanu · XII 2026
+
+114. [Berliner Tageblatt, 15 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPAOSZ2HWDVU7UE325AZQ5YADAR7LRMW?issuepage=2) · DE  
+   S. 2: o napadach na Żydów w okolicy, także w Brzeziu — Odczyt ze skanu · XII 2026
+
+115. [Mülheimer Volkszeitung, 4 XII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3FA6HTZPSPWYLJFEYOKEBAVRADRMBBA?issuepage=9) · DE  
+   S. 9: „Parität im Osten”, przedruk z katolickiej gazety z Gdańska — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger, 4 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34) · DE  
+   S. 34: wpis kasy oszczędności i pożyczek w Brzeziu do rejestru — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger, 28 XII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YUUPVMEJ74PX5EMKVG5WIZM2FDOATHXW?issuepage=33) · DE  
+   S. 33: zmiana w zarządzie kasy w Brzeziu — Odczyt ze skanu · XII 2026
+
+118. [Deutscher Reichsanzeiger, 22 IX 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRMHWDXG6P4LFBOERNZT7PID36SA4OSH?issuepage=16) · DE  
+   S. 16: rozwiązanie kasy w Brzeziu — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger, 17 II 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OG5V5QDDQSR32BAAWG2XBVYQBHRUZVZF?issuepage=33) · DE  
+   S. 33: wykreślenie kasy w Brzeziu z rejestru — Odczyt ze skanu · XII 2026
+
+120. [Harburger Tageblatt, 4 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8) · DE  
+   S. 8: „Eine seltsame Wette”, zakład o 36 par kiełbasek — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
