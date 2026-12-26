@@ -336,6 +336,12 @@ Wiadomość w gazecie spod Hamburga, czerwiec 1930 roku. [120](https://www.deu
 
 Przed wojną w Brzeziu było około 62 gospodarstw i 80 domów robotników oraz rzemieślników. Jedna część wsi nazywała się „Krumme Seite”, Krzywa Strona. W 1939 roku wieś miała 912 mieszkańców, prawie trzystu mniej niż w 1895. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
+### Zella i Franz
+
+Zella Neumann urodziła się w Brzeziu 3 marca 1880 roku. Była Żydówką. Wiosną 1940 roku trzymano ją w obozie przejściowym w Poznaniu. Wywożono tam ludzi z Piły, gdzie w lutym zebrano Żydów z całej rejencji. 6 kwietnia wywieziono ją stamtąd autobusem. [129](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Potem trafiła do „żydowskiego domu pracy” w Radinkendorf koło Beeskow, pod nadzór gestapo. [130](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) 14 kwietnia 1942 roku wywieziono ją do getta w Warszawie. [131](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Późniejszych wiadomości o niej nie znaleźliśmy.
+
+Franz Lissner nie był Żydem. Był katolikiem, synem krawca. Urodził się w Brzeziu 2 sierpnia 1900 roku. Był murarzem. Po 1925 roku mieszkał w Uetersen pod Hamburgiem. Kilka razy skazano go, między innymi za kradzieże. W kwietniu 1938 roku zabrano go do obozu Buchenwald. Naziści zamykali wtedy ludzi, których nazywali „stroniącymi od pracy”. W 1944 roku skończył się jego kolejny wyrok, ale go nie wypuszczono. Trafił do obozu Neuengamme. Zmarł tam 4 lutego 1945 roku. Miał 44 lata. W papierach obozu wpisano chorobę jelit. Autor opracowania pisze, że nie jest to pewne. [132](https://www.spurensuche-kreis-pinneberg.de/spur/franz-leo-lissner-1900-1945-opfer-der-aktion-arbeitsscheu-reich/)
+
 ### 25 lutego 1945
 
 Radzieckie czołgi nadjechały od [Międzyborza](https://adamzorib.github.io/miedzyborz/). W Brzeziu trafiły na silny opór. Dowódca wysłał więc batalion, który objechał wieś i uderzył od zachodu. Wieczorem brygada była już pod Białym Borem. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Tak opisała to gazeta w czterdziestą rocznicę. Inne kalendarium podaje, że wieś zajęto 27 lutego. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Może czołgi przejechały pierwsze, a piechota przyszła później.
@@ -530,6 +536,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1930** — Gazeta pisze o człowieku, najpewniej z Brzezia, który zjadł 36 par kiełbasek. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KKNS4MXRJTHWZRSTMZDCWTGBYGLUI7CW?issuepage=8)
 
+**14 IV 1942** — Zella Neumann, urodzona w Brzeziu, wywieziona do getta w Warszawie. [131](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
+**4 II 1945** — W obozie Neuengamme umiera murarz Franz Lissner, urodzony w Brzeziu. [132](https://www.spurensuche-kreis-pinneberg.de/spur/franz-leo-lissner-1900-1945-opfer-der-aktion-arbeitsscheu-reich/)
+
 **25 II 1945** — Walki o wieś. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
 
 **III–IV 1947** — Eickfier, Wołowe Lasy i Brzezie. [37](https://polona.pl/preview/833673eb-99a1-4063-981c-8fc87b95c08c) [38](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
@@ -611,6 +621,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Joseph Frydrychowicz** — nauczyciel, nagrodzony za drzewa owocowe
 
 **Franz Sengpiel i Josef Klemp** — nauczyciel z Elbląga i lekarz, urodzeni we wsi
+
+**Zella Neumann** — urodzona w Brzeziu, wywieziona do getta w Warszawie
+
+**Franz Lissner** — murarz, zmarł w obozie Neuengamme
 
 **Johann i Anton Wollschlägerowie** — żołnierze rezerwy, 1885 rok
 
@@ -1109,6 +1123,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [„Skarby Pomorza”, broszura samorządu województwa pomorskiego z 2014 roku](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) · PL  
    S. 18: Brzezie na liście miejscowości, w których odnowiono kościoły. — Strona internetowa · XII 2026
+
+129. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+   zestawienie z 9 kwietnia 1940 roku o ludziach zebranych w Pile i listy wyjazdów z obozu Główna w Poznaniu — Odczyt ze skanu · XII 2026
+
+130. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+   „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
+
+131. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+   Zella Neumann, ur. 3 III 1880 w Brzeziu; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+132. [Spurensuche Kreis Pinneberg, Franz Leo Lissner](https://www.spurensuche-kreis-pinneberg.de/spur/franz-leo-lissner-1900-1945-opfer-der-aktion-arbeitsscheu-reich/) · DE  
+   murarz, ur. 1900 w Brzeziu, katolik; Buchenwald, Neuengamme — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
