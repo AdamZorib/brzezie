@@ -130,6 +130,16 @@ W latach 1863–1864 Brzezie zostało osobną parafią. Należały do niej koś
 
 ## 1871–1918 · „W zdrowej okolicy”
 
+### Czterech, którzy nie posłuchali
+
+Jesienią 1873 roku wybierano posłów do pruskiego sejmu. Najpierw każda okolica wybierała elektorów, a dopiero oni głosowali na posła. Kandydował landrat von Oven z Człuchowa. Po wyborach do Berlina przyszły skargi, że urzędnicy kupowali głosy obietnicami. [W Koczale](https://adamzorib.github.io/koczala/#glosy) chodziło o pensję dla nauczyciela. „Podobne obietnice i upomnienia” miały paść także w Brzeziu. Jakie, skarga nie mówi. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
+Komisja sejmowa zajrzała do list. Głosowano 4 listopada w Chojnicach. Czterech elektorów z Brzezia i tak nie poparło landrata. Sprawę więc odłożono. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Ich nazwisk w druku nie ma.
+
+![I tak nie zagłosowali](assets/nie-posluchali-1874.webp)
+
+Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
 ### Bydło, smoła i praca daleko
 
 Urzędowa książka z 1878 roku opisuje Brzezie w siedmiu wierszach. Piaszczysta ziemia, ale zdrowa okolica. 1189 mieszkańców. Handlują bydłem i smołą. Latem część z nich wyjeżdża do pracy „w lepsze strony”. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
@@ -141,16 +151,6 @@ Dwanaście lat później Karl Kaerger wydał książkę o ludziach, którzy co 
 Hasło w urzędowej książce o poczcie Rzeszy. [21](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=88)
 
 W czerwcu 1910 roku gazeta podała, że państwową odznakę honorową dostał Albert Patzwahl z Brzezia. Przedtem był w Jastrowiu. Pomagał pilnować przejazdu kolejowego. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_127_165240/page/n6)
-
-### Czterech, którzy nie posłuchali
-
-Jesienią 1873 roku wybierano posłów do pruskiego sejmu. Najpierw każda okolica wybierała elektorów, a dopiero oni głosowali na posła. Kandydował landrat von Oven z Człuchowa. Po wyborach do Berlina przyszły skargi, że urzędnicy kupowali głosy obietnicami. [W Koczale](https://adamzorib.github.io/koczala/#glosy) chodziło o pensję dla nauczyciela. „Podobne obietnice i upomnienia” miały paść także w Brzeziu. Jakie, skarga nie mówi. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
-
-Komisja sejmowa zajrzała do list. Głosowano 4 listopada w Chojnicach. Czterech elektorów z Brzezia i tak nie poparło landrata. Sprawę więc odłożono. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Ich nazwisk w druku nie ma.
-
-![I tak nie zagłosowali](assets/nie-posluchali-1874.webp)
-
-Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [79](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 ### Dłużnik w Ameryce
 
