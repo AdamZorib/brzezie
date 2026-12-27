@@ -318,6 +318,10 @@ Trzynaście razy powtarza się wśród nich Wollschläger, z różną pisownią
 
 ## 1918–1945 · Poniedziałek w południe
 
+### Ospa
+
+Od 4 do 10 stycznia 1920 roku zapisano w całych Niemczech piętnaście zachorowań na ospę. Jedno było w Brzeziu, a jedno w [Dębnicy](https://adamzorib.github.io/debnica/#ospa1920). [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7) Co się stało z chorym, urzędowy wykaz nie mówi.
+
 ### Kasa na trzy lata
 
 6 marca 1921 roku powstała w Brzeziu kasa oszczędności i pożyczek. Miała też wspólnie kupować rzeczy potrzebne w gospodarstwach i sprzedawać plony. W zarządzie byli nauczyciel Gustav Michaelis oraz gospodarze Franz Roggenbuck i Andreas Schülke. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34) Pod koniec 1922 roku Schülkego zastąpił żandarm Friedrich Hundertmark. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YUUPVMEJ74PX5EMKVG5WIZM2FDOATHXW?issuepage=33) W lutym 1923 roku na miejsce nauczyciela Michaelisa wpisano gospodarza Johanna Sengpiela. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ARVYFDOM6MJ24OYMA3KP6KSAF2DSD64S?issuepage=33) Potem przyszła wielka inflacja. W sierpniu 1924 roku członkowie rozwiązali kasę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRMHWDXG6P4LFBOERNZT7PID36SA4OSH?issuepage=16) Pół roku później skreślono ją z rejestru. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OG5V5QDDQSR32BAAWG2XBVYQBHRUZVZF?issuepage=33) Powodu rejestr nie podaje.
@@ -577,6 +581,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1914** — Śmiertelny wypadek przy młóceniu u Wollschlägera, najpewniej w Brzeziu. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_067_168619/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 38 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+
+**I 1920** — Jedno zachorowanie na ospę. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7)
 
 **6 III 1921** — Powstaje kasa oszczędności i pożyczek. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FD3YAWITO77AVDMDRVY7WT5ULDKV4CXN?issuepage=34)
 
@@ -1214,6 +1220,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) · PL  
    S. 15: książka tej samej autorki. Gazeta nazywa ją mieszkanką gminy Rzeczenica. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 I 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYZMINBIW4NCKU375TYYA54GEKZGKGWI?issuepage=7) · DE  
+   S. 7, wykaz chorób zakaźnych: ospa w Niemczech od 4 do 10 I 1920. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
