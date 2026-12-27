@@ -168,7 +168,7 @@ List z Brzezia w gazecie katolickiej z Gdańska. [25](https://archive.org/det
 
 ### Telefon
 
-25 czerwca 1885 roku wieś połączono telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134)
+Od 1 czerwca 1873 roku wieś miała agencję pocztową, czyli małą pocztę. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81646029) 25 czerwca 1885 roku połączono ją telefonem z pocztą w Białym Borze. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr149_121134)
 
 W 1898 roku można już było przyjść na pocztę w Brzeziu i zadzwonić do Człuchowa, Białego Boru i ponad trzydziestu innych miejscowości. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. Gazeta zachęcała: ze wsi da się teraz porozmawiać z lekarzem albo z weterynarzem w mieście. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
